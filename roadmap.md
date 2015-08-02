@@ -2,7 +2,7 @@
 
 # Idea dump for changes
 
-# General attack
+# General attack - Waveform Suite classes (branch wfs_rewire)
 1. Create new NSLC class (done!)
 2. Rewire scnlobject to take advantage of the NSLCtag class in the background (doneish)
 3. Rename the NSLCtag class to something pronounceable. (Haven't decided on a name yet)
