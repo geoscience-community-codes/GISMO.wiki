@@ -1,6 +1,6 @@
 Let's assume your copy of GISMO is stored locally on your filesystem as /home/username/src/gismotools.
 
-Start MATLAB. At the MATLAB prompt, type:
+Start MATLAB. At the MATLAB prompt (>>), type:
 
     >> edit startup.m
 
