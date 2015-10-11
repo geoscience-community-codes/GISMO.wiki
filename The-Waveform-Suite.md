@@ -8,7 +8,8 @@ The waveform class is designed to allow easy data retrieval from a variety of so
 *         History feature tracks changes to your waveforms
 *         Plotting tools for all included data types
 *         Object architecture provides a stable base for writing more complex programs
-        The waveform toolbox was written by Celso Reyes and tested in Matlab release 2006b. Data can be imported from Antelope databases (requires the BRTT Antelope toolbox), Winston databases, SAC and Seisan files. With minimal coding, most any homegrown Matlab format can take advantage of the waveform architecture.
+
+The waveform toolbox was written by Celso Reyes and tested in Matlab release 2006b. Data can be imported from Antelope databases (requires the BRTT Antelope toolbox), Winston databases, SAC and Seisan files. With minimal coding, most any homegrown Matlab format can take advantage of the waveform architecture.
 
 The waveform object:
 
