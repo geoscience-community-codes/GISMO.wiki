@@ -1,6 +1,6 @@
 GISMO includes the Waveform Suite. The Waveform Suite is also distributed as a stand alone product on the MATLAB Exchange. The Waveform Suite was originally written by Celso Reyes and tested in MATLAB release 2006b. It comprises of the following classes:
 
-## The Waveform Class
+# The Waveform Class
 The waveform class is designed to allow easy data retrieval from a variety of sources and to make basic waveform research quick and easy. It is a toolset that allows the creation of more sophisticated programs without having to be concerned with all details. Features include: 
 *         Use any regularly sampled data stream
 *         Mathematical functions: +, -, /, .*, .^
@@ -23,13 +23,13 @@ The waveform class:
 
 Browse an extensive [[waveform tutorial]] and a [[primer on object-oriented programming]] in MATLAB.
 
-## The Datasource Class
+# The Datasource Class
 
-## The Scnlobject Class
+# The Scnlobject Class
 
-## The Filterobject Class
+# The Filterobject Class
 
-## The Spectralobject Class
+# The Spectralobject Class
 
 
 
