@@ -1,0 +1,1 @@
+Cookbooks are executable snippets of the tutorials.
