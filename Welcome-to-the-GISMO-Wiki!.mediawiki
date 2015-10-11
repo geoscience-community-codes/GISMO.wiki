@@ -1,5 +1,5 @@
 
-# What is GISMO?
+# [[What is GISMO?]]
 
 # Getting started
 
