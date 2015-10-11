@@ -1,0 +1,1 @@
+To use GISMO you will need MATLAB (at least which version?). Some of the code might be compatible with Octave, but this has not been tested.
