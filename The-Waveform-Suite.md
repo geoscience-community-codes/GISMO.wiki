@@ -1,3 +1,6 @@
+GISMO includes the Waveform Suite. The Waveform Suite is also distributed as a stand alone product on the MATLAB Exchange. The Waveform Suite was originally written by Celso Reyes and tested in MATLAB release 2006b. It comprises of the following classes:
+
+## The Waveform Class
 The waveform class is designed to allow easy data retrieval from a variety of sources and to make basic waveform research quick and easy. It is a toolset that allows the creation of more sophisticated programs without having to be concerned with all details. Features include: 
 *         Use any regularly sampled data stream
 *         Mathematical functions: +, -, /, .*, .^
@@ -9,15 +12,24 @@ The waveform class is designed to allow easy data retrieval from a variety of so
 *         Plotting tools for all included data types
 *         Object architecture provides a stable base for writing more complex programs
 
-The waveform toolbox was written by Celso Reyes and tested in Matlab release 2006b. Data can be imported from Antelope databases (requires the BRTT Antelope toolbox), Winston databases, SAC and Seisan files. With minimal coding, most any homegrown Matlab format can take advantage of the waveform architecture.
+Data can be imported from Antelope databases (requires the BRTT Antelope toolbox), Winston databases, SAC and Seisan files. With minimal coding, most any homegrown MATLAB format can take advantage of the waveform architecture.
 
-The waveform object:
+The waveform class:
 
 *         makes playing with data easier by automating the tedious aspects of data manipulation
 *         makes programs more stable by ensuring proper data typing
 *         makes code more portable by reading multiple formats and functioning on multiple systems
 *         makes troubleshooting faster by providing more detailed messages and warnings
-*         Browse extensive waveform tutorial and matlab object primer.
 
-Note that the Waveform suite is also distributed as a stand alone product on the Matlab Exchange. The version here is bundled with the correlation toolbox and contributed software.
+Browse an extensive [[waveform tutorial]] and a [[primer on object-oriented programming]] in MATLAB.
+
+## The Datasource Class
+
+## The Scnlobject Class
+
+## The Filterobject Class
+
+## The Spectralobject Class
+
+
 
