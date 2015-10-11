@@ -1,4 +1,3 @@
-<strong>Welcome to the GISMO wiki!</strong>
 
 # What is GISMO?
 
