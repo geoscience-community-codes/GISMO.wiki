@@ -3,27 +3,27 @@
 
 # Getting started
 
-## Requirements
+## [[Requirements]]
 
 ## [[Downloading]]
 
-## Installation
+## [[Installation]]
 
-## Testing your installation
+## [[Testing your installation]]
 
-## Stay informed
+## [[Stay informed]]
 
-# Documentation
+# [[Documentation]]
 
-# Tutorials
+# [[Tutorials]]
 
-# Cookbooks
+# [[Cookbooks]]
 
-# Examples
+# [[Examples]]
 
-# Educational materials
+# [[Educational materials]]
 
-# Development
+# [[Development]]
 ## Re-engineering the Waveform Suite - a [[roadmap]]
 ## [[datasource-rethink]]
 ## [[moving-from-scnlobject-to-channeltag]]
