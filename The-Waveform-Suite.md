@@ -1,4 +1,4 @@
-GISMO includes the Waveform Suite. The Waveform Suite is also distributed as a stand alone product on the MATLAB Exchange. The Waveform Suite was originally written by Celso Reyes and tested in MATLAB release 2006b. It comprises of the following classes:
+GISMO includes the Waveform Suite. The Waveform Suite is also distributed as a stand alone product on [MATLAB's File Exchange](http://www.mathworks.com/matlabcentral/fileexchange/23809-the-waveform-suite-for-matlab). The Waveform Suite was originally written by Celso Reyes and tested in MATLAB release 2006b. It comprises of the following classes:
 
 # The Waveform Class
 The waveform class is designed to allow easy data retrieval from a variety of sources and to make basic waveform research quick and easy. It is a toolset that allows the creation of more sophisticated programs without having to be concerned with all details. Features include: 
