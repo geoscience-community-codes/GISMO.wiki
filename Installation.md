@@ -13,9 +13,9 @@ Save this file, then execute it:
 
     >> startup
 
-If you have installed GISMO correctly, the follow command:
+If you have installed GISMO correctly, the following command:
 
     >> which readCatalog
 
 should return:
-/home/username/src/gismotools/GISMO/classes/catalog/readCatalog.m
+    /home/username/src/gismotools/GISMO/classes/catalog/readCatalog.m
