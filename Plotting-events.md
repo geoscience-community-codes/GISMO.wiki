@@ -6,13 +6,13 @@ There are several built-in methods for plotting Events objects.
 
 1. Magnitude-time plot
 
-    >> eventsObject.plot_time()
+    `>> eventsObject.plot_time()`
 
 2. Map view & cross-sections
 
-    >> eventsObject.plot()
+    `>> eventsObject.plot()`
 
 3. 3D-Hypocenters
 
-    >> eventsObject.plot3()
+    `>> eventsObject.plot3()`
 
