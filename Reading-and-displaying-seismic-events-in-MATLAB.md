@@ -72,6 +72,7 @@ What are the depths and magnitudes of our Redoubt database as a function of time
 
 ## 3D-Hypocenters
 For a 3D hypocenter map, use plot3:
+
     >> eventsObject.plot3()
 
 # Section 4: PLOTTING B-VALUES & ESTIMATING MAGNITUDE OF COMPLETENESS
@@ -129,37 +130,40 @@ Or they can of course be plotted in separate figure windows:
     >> eventrateObject2.plot('metric', 'mean_mag')
     >> eventrateObject2.plot('metric', 'cum_mag')
 
-
 These are the same metrics, binsize and stepsize used by the [AVO swarm tracking system] (http://www.aeic.alaska.edu/input/west/papers/2009_srl_thompson_redoubtSwarms.pdf).
+
+Two more simple plot types are:
+
+    >> eventrateObject.helenaplot()
+
+and: 
+
+    >> eventrateObject.pythonplot()
+
+For more information about EventRate objects, see the tutorial topic [[The EventRate class]]. 
+
+# Section 5: Loading data from a Seisan (Nordic) database
+Here we load events from a Seisan catalog. A Seisan "Sfile" contains all the metadata for 1 event. These Sfiles are stored in a flat-file database structure the path to which is: $SEISAN_TOP/REA/databaseName. Sfiles are organized in year/month subdirectories under this path. 
+
+The following will navigate this where in this case $SEISAN_TOP = '/raid/data/seisan' and the databaseName is MVOE_ which stands for the Montserrat Volcano Observatory Event database. (In Seisan, databaseName is limited to exactly 5 characters).
+
+This example will load all Sfiles for January 1st, 2000. This is a slow function to run as MATLAB is slow at parsing text files, and there are many events per day in this particular database.
+
+    >> eventsObject = readEvents('seisandb', ...
+            'dbpath', fullfile('/raid','data','seisan','REA','MVOE_'), ...
+            'starttime', '2000/01/01', ....
+            'endtime', '2000/01/02');
+
+This Events object can now be explored using eev, which is modelled on the program of the same name in Seisan. This is an interactive function.
+
+    >> eventsObject.eev()
+
+You will see:
+
+    2000-01-01 00:51:06 l   NaN:  ?
+
+From there type h <ENTER> to see the list of options. For example, f takes you to the next event, s will show you the S-file, p will plot the corresponding waveforms providing the waveform data are available at the path indicated in the S-file.
 
 This concludes this tutorial.
 
-%% Section 5: Loading data from a Seisan (Nordic) database
-% Here we load events from a Seisan catalog. A Seisan
-% "Sfile" contains all the metadata for 1 event.
-% These Sfiles are stored in a flat-file database structure the path to
-% which is: $SEISAN_TOP/REA/databaseName. Sfiles are organized in
-% year/month subdirectories under this path. The following will navigate
-% this where in this case $SEISAN_TOP = '/raid/data/seisan' and the
-% databaseName is MVOE_ which stands for the Montserrat Volcano Observatory
-% Event database. (In Seisan, databaseName is limited to exactly 5
-% characters).
-% This example will load all Sfiles for January 1st, 2000. This is a slow
-% function to run as MATLAB is slow at parsing text files.
-eventsObject = readEvents('seisandb', 'dbpath', fullfile('/raid','data','seisan','REA','MVOE_'), 'snum', datenum(2000,1,1), 'enum', datenum(2000,1,2) );
 
-% This Events object can now be explored using eev, which is modelled on
-% the program of the same name in Seisan. We will not run this here because
-% it is an interactive function which would cause this cookbook to fail.
-% But here is what you would do:
-% >> eventsObject.eev()
-% You will see:
-% 2000-01-01 00:51:06 l   NaN:  ?
-% From there type h <ENTER> to see the list of options. s will show you the
-% S-file. p will plot the corresponding waveforms using waveform>mulplt.
-
-% %% Helena Plot
-% eventrateObject.helenaplot()
-% 
-% %% Python plot
-% eventrateObject.pythonplot()
