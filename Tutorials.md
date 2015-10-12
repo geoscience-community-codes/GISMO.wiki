@@ -8,9 +8,16 @@ Purpose:
 * Plotting events
 
 ## [[Loading events from IRIS DMC]]
+## [[Plotting events]]
+## [[Loading events from an Antelope database]]
+## [[Loading events from a Seisan database]]
+
 ## [[Reading and displaying seismic events in MATLAB]]
 
 # The EventRate Class
+## [[Creating an EventRate object from an Events object]]
+## [[Creating an EventRate object manually]]
+## [[Plotting event rates and cumulative magnitude (energy release) rates]]
 
 
 
