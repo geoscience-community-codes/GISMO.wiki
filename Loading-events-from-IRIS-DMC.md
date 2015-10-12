@@ -37,6 +37,7 @@ Now we'll do another example - we will get events within 200 km of the great M9.
     Depth:      30 km
 
 We will limit our search to 1 day before and after the earthquake:
+
     >> mainshocktime = datenum('2011/03/11 05:46:24')
     >> eventsObject = readEvents('iris', ...
            'radialcoordinates', [38.297 142.372 km2deg(200)], ...
