@@ -61,84 +61,78 @@ This should load 1441 events. What if we only want events within 20km of Redoubt
                   'subset_expression', 'deg2km(distance(lat, lon, redoubtLat, redoubtLon))<20.0');
        end
 
-Now there should be 1397 events. A lot better than 2! Let's save this dataset to a MAT file
+Now there should be 1397 events. A lot better than 2! Let's save this dataset to a MAT file:
+
     >> eventsObject.save('avo_redoubt.mat')
 
+# Section 3: PLOTTING HYPOCENTERS
+## Magnitude-time plot
+What are the depths and magnitudes of our Redoubt database as a function of time?
+    >> eventsObject.plot_time()
+
+## 3D-Hypocenters
+For a 3D hypocenter map, use plot3:
+    >> eventsObject.plot3()
+
+# Section 4: PLOTTING B-VALUES & ESTIMATING MAGNITUDE OF COMPLETENESS
+Code from "ZMap" (written by Stefan Wiemer and others) has been added to Events to compute and plot bvalues. Use the bvalue method:
+
+    >> eventsObject.bvalue()
+
+This will give a menu of techniques available to compute b-value (b) and magnitude of completeness (Mc). We will use the first menu option:
+
+    >> eventsObject.bvalue(1)
 
 
-%% Section 3: PLOTTING HYPOCENTERS
-% Magnitude-time plot
-% -------------------
-% You should see that there are 1441 events in these 3 days. What are their
-% depths and magnitudes as a function of time?
-eventsObject.plot_time()
+# Section 5: PLOTTING EVENT COUNTS & ENERGY RELEASE RATES
+For a quick plot of earthquakes per hour, we create an eventrate object and then plot it. Here our binsize is 1/24 days, i.e. 1 hour.
 
-% 3D-Hypocenters
-% --------------
-% For a 3D hypocenter map, use plot3:
-eventsObject.plot3()
+    >> eventrateObject = eventsObject.eventrate('binsize', 1/24);
+    >> eventrateObject.plot()
 
-%% Section 4: PLOTTING B-VALUES & ESTIMATING MAGNITUDE OF COMPLETENESS
-% Code from "ZMap" (written by Stefan Wiemer and others) has been added
-% to Events to compute and plot bvalues. Use the bvalue method:
-eventsObject.bvalue()
+Now let's change to a smaller bin size of just 20 minutes:
 
-% This will give a menu of techniques available to compute b-value (b) and
-% magnitude of complteness (Mc)
-eventsObject.bvalue(1)
-% will use technique 1
+    >> eventrateObject = eventsObject.eventrate('binsize', 20/1440);
+    >> plot(eventrateObject);
 
-%% Section 5: PLOTTING EVENT COUNTS & ENERGY RELEASE RATES
-% For a quick plot of earthquakes per hour, we create an eventrate object
-% and then plot it. Here our binsize is 1/24 days, i.e. 1 hour.
-eventrateObject = eventsObject.eventrate('binsize', 1/24);
-eventrateObject.plot()
+## Event rates for overlapping time windows
+Sometimes it is desirable to compute event rate metrics for sliding - i.e. overlapping - time windows. This is easily done with the 'stepsize' parameter. If omitted, stepsize defaults to the binsize - which is the length of the time window. So in the previous example, both binsize and stepsize were 1.0 hours. But we can just as easily compute an eventrate object for the same Events object with a binsize of 1 hour, and stepsize of just 5 minutes. 
 
-% Now let's change to a smaller bin size of just 20 minutes
-eventrateObject = eventsObject.eventrate('binsize', 20/1440);
-plot(eventrateObject);
+    >> eventrateObject = eventsObject.eventrate('binsize', 1/24,  'stepsize', 5/1440);
+    >> eventrateObject.plot()
 
-%% Event rates for overlapping time windows
-% Sometimes it is desirable to compute event rate metrics for sliding -
-% i.e. overlapping - time windows. This is easily done with the 'stepsize'
-% parameter. If omitted, stepsize defaults to the binsize - which is the
-% length of the time window. So in the previous example, both binsize and
-% stepsize were 1.0 hours. But we can just as easily compute an eventrate
-% object for the same Events object with a binsize of 1 hour, and stepsize
-% of just 5 minutes. 
-% eventrateObject = eventsObject.eventrate('binsize', 1/24,  'stepsize', 5/1440);
-% eventrateObject.plot()
+## Plots of other event rate metrics
 
-%% Plots of other event rate metrics
-% eventrateObject.plot() is actually equivalent to typing:
-%   eventrateObject.plot(), 'metric', 'counts');
-% 
-% The full list of metrics that can be plotted are:
-% * counts
-% * mean_rate
-% * median_rate
-% * cum_mag
-% * mean_mag
-% * median_mag
-% * energy
-% 
-% All of these are properties of an eventrate object except for energy,
-% which is computed from _cum_mag_ on-the-fly.
-%
-% Several can be plotted at once in subplots of the same figure using a cell array:
-%
-%     eventrateObject.plot('metric', {'mean_rate'; 'median_rate'; 'mean_mag'; 'cum_mag'});
-%
-% Or they can of course be plotted in separate figure windows:
-%     eventrateObject2.plot('metric', 'mean_rate')
-%     eventrateObject2.plot('metric', 'median_rate')
-%     eventrateObject2.plot('metric', 'mean_mag')
-%     eventrateObject2.plot('metric', 'cum_mag')
-eventrateObject.plot('metric', {'mean_rate'; 'median_rate'; 'mean_mag'; 'cum_mag'});
+    >> eventrateObject.plot() 
 
-% These are the same metrics, binsize and stepsize used by the AVO swarm tracking system.
-% See: < <http://www.aeic.alaska.edu/input/west/papers/2009_srl_thompson_redoubtSwarms.pdf> >
-% for details.
+is actually equivalent to typing:
+
+    >> eventrateObject.plot(), 'metric', 'counts');
+
+The full list of metrics that can be plotted are:
+* counts
+* mean_rate
+* median_rate
+* cum_mag
+* mean_mag
+* median_mag
+* energy
+ 
+All of these are properties of an eventrate object except for energy, which is computed from _cum_mag_ on-the-fly. Several can be plotted at once in subplots of the same figure using a cell array:
+
+    >> eventrateObject.plot('metric', {'mean_rate'; 'median_rate'; 'mean_mag'; 'cum_mag'});
+
+Or they can of course be plotted in separate figure windows:
+
+    >> eventrateObject2.plot('metric', 'mean_rate')
+    >> eventrateObject2.plot('metric', 'median_rate')
+    >> eventrateObject2.plot('metric', 'mean_mag')
+    >> eventrateObject2.plot('metric', 'cum_mag')
+
+
+These are the same metrics, binsize and stepsize used by the [AVO swarm tracking system] (http://www.aeic.alaska.edu/input/west/papers/2009_srl_thompson_redoubtSwarms.pdf).
+
+This concludes this tutorial.
 
 %% Section 5: Loading data from a Seisan (Nordic) database
 % Here we load events from a Seisan catalog. A Seisan
