@@ -10,6 +10,7 @@ There are several built-in methods for plotting Events objects.
 
 ![Missing figure - example of Events.plot()](file:///Users/thompsong/plot.png)
 
+
 2. Map view & cross-sections
 
     `>> eventsObject.plot()`
