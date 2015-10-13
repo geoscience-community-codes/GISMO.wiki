@@ -39,10 +39,10 @@ All of these are properties of an eventrate object except for energy, which is c
 
 Or they can of course be plotted in separate figure windows:
 
-    >> eventrateObject2.plot('metric', 'mean_rate')
-    >> eventrateObject2.plot('metric', 'median_rate')
-    >> eventrateObject2.plot('metric', 'mean_mag')
-    >> eventrateObject2.plot('metric', 'cum_mag')
+    >> eventrateObject.plot('metric', 'mean_rate')
+    >> eventrateObject.plot('metric', 'median_rate')
+    >> eventrateObject.plot('metric', 'mean_mag')
+    >> eventrateObject.plot('metric', 'cum_mag')
 
 These are the same metrics, binsize and stepsize used by the [AVO swarm tracking system] (http://www.aeic.alaska.edu/input/west/papers/2009_srl_thompson_redoubtSwarms.pdf).
 
