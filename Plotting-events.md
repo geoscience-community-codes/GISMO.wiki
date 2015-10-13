@@ -8,14 +8,19 @@ There are several built-in methods for plotting Events objects.
 
     `>> eventsObject.plot_time()`
 
+A
+
 ![Missing figure - example of Events.plot_time()](images/events.plot_time.png)
+
+B
 
 ![](https://github.com/giseislab/gismotools.wiki/raw/master/images/events.plot_time.png)
 
+C
+
 [[images/events.plot_time.png]]
 
-![Missing figure - example of Events.plot()](file:///Users/thompsong/plot.png)
-
+D
 
 2. Map view & cross-sections
 
