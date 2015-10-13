@@ -7,6 +7,8 @@ There are several built-in methods for plotting Events objects.
 1. Magnitude-time plot
 
     `>> eventsObject.plot_time()`
+
+![Missing figure - example of Events.plot_time()](images/Events.plot_time.png)
 [[images/Events.plot_time.png]]
 
 ![Missing figure - example of Events.plot()](file:///Users/thompsong/plot.png)
