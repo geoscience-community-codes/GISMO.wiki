@@ -1,3 +1,7 @@
+[Previous]([[Loading events from IRIS DMC]])
+***
+
+
 Let's use the Tohoku dataset we saved in [[  ]].
 
     >> load tohoku_events_1day.mat
