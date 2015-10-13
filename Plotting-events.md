@@ -10,7 +10,8 @@ There are several built-in methods for plotting Events objects.
 
 ![Missing figure - example of Events.plot_time()](images/Events.plot_time.png)
 
-![](https://github.com/giseislab/gismotools.wiki/blob/master/images/Events.plot_time.png)
+![](https://github.com/giseislab/gismotools.wiki/raw/master/images/Events.plot_time.png)
+
 [[images/Events.plot_time.png]]
 
 ![Missing figure - example of Events.plot()](file:///Users/thompsong/plot.png)
