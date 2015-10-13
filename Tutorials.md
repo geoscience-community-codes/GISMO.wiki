@@ -15,6 +15,11 @@ Purpose:
 ## [[Reading and displaying seismic events in MATLAB]]
 
 # The EventRate Class
+
+Purpose:
+* Plotting event rates, e.g. earthquakes per day, or per hour, by classification type
+* Plotting energy release rates & cumulative magnitudes
+
 ## [[Creating an EventRate object from an Events object]]
 ## [[Creating an EventRate object manually]]
 ## [[Plotting event rates and cumulative magnitude (energy release) rates]]
