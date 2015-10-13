@@ -1,4 +1,4 @@
-[Previous](https://github.com/giseislab/gismotools/wiki/Loading-events-from-IRIS-DMC)
+[Previous](Loading-events-from-IRIS-DMC)
 ***
 
 
