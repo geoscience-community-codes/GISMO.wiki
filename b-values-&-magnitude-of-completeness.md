@@ -9,15 +9,15 @@ Use the bvalue method:
 
 This will give a menu of techniques available to compute b-value (b) and magnitude of completeness (Mc):
 
-`--------------------------------------------------------
-Usage is: eventsObject.bvalue(mcType)
---------------------------------------------------------
-mcType can be:
-1: Maximum curvature
-2: Fixed Mc = minimum magnitude (Mmin)
-3: Mc90 (90% probability)
-4: Mc95 (95% probability)
-5: Best combination (Mc95 - Mc90 - maximum curvature)`
+`--------------------------------------------------------`
+`Usage is: eventsObject.bvalue(mcType)`
+`--------------------------------------------------------`
+`mcType can be:`
+`1: Maximum curvature`
+`2: Fixed Mc = minimum magnitude (Mmin)`
+`3: Mc90 (90% probability)`
+`4: Mc95 (95% probability)`
+`5: Best combination (Mc95 - Mc90 - maximum curvature)`
 
 We will use the first menu option:
 
