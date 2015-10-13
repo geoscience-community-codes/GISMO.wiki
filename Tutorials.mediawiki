@@ -15,7 +15,7 @@
 ### [[Peak rate and maximum magnitude]]
 ### [[b-values & magnitude of completeness]]
 
-## [[Saving events to disk]]:
+## [[Writing events to disk]]:
 
 # The EventRate Class
 
