@@ -16,3 +16,4 @@ Antelope users: This can then be opened in the normal way with dbe in Mac/Linux 
 
 This database can now be reloaded with:
 
+    >> ev = readEvents('antelope', 'dbpath','myeventsdb')
