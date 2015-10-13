@@ -21,6 +21,6 @@ There are several built-in methods for plotting Events objects.
 
     `>> eventsObject.plot3()`
 
-[[images/events.plot3]]
+[[images/events.plot3.png]]
 
 
