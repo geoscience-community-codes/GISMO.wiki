@@ -15,7 +15,10 @@ Purpose:
 ### Plotting events:
 * [[Plotting events on a map]]
 * [[Plotting time series of events]]
+
+### Computation:
 * [[Peak rate and maximum magnitude]]
+* [[b-values]]
 
 ### [[Reading and displaying seismic events in MATLAB]]
 
