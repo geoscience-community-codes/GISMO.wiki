@@ -1,6 +1,9 @@
-Code from "ZMap" (written by Stefan Wiemer and others) has been added to Events to compute and plot b-values and the magnitude of completeness. Definitions:
+Code from "ZMap" (written by Stefan Wiemer and others) has been added to Events to compute and plot b-values and the magnitude of completeness. 
 
-* b-value: the slope of a plot of the logarithm of the cumulative number of events against magnitude. A measure of the number of small earthquakes to larger earthquakes
+Definitions:
+
+* b-value: the slope of a plot of the logarithm of the cumulative number of events against magnitude. A measure of the number of small earthquakes to larger earthquakes.
+
 * magnitude of completeness (Mc): all events with magnitude>=Mc are in the catalog. Below Mc, not all events are detected, and below the magnitude detection threshold, no events are captured.
  
 Use the bvalue method:
