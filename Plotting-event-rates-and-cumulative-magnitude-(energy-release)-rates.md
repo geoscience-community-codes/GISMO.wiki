@@ -43,7 +43,7 @@ All of these are properties of an eventrate object except for energy, which is c
 
     >> eventrateObject.plot('metric', {'mean_rate'; 'median_rate'; 'mean_mag'; 'cum_mag'});
 
-[[images/eventrate.plot.4.png]]
+[[images/eventrate.plot.4.png|height=200|width=800]]
 
 Or they can of course be plotted in separate figure windows:
 
