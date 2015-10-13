@@ -7,10 +7,15 @@ Purpose:
 * Saving events to various data formats
 * Plotting events
 
-### [[Loading events from IRIS DMC]]
-### [[Plotting events]]
-### [[Loading events from an Antelope database]]
-### [[Loading events from a Seisan database]]
+### Reading events:
+* [[Reading events from IRIS DMC]]
+* [[Reading events from an Antelope database]]
+* [[Reading events from a Seisan database]]
+
+### Plotting events:
+* [[Plotting events on a map]]
+* [[Plotting time series of events]]
+* [[Peak rate and maximum magnitude]]
 
 ### [[Reading and displaying seismic events in MATLAB]]
 
