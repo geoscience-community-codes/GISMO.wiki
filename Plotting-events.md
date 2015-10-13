@@ -2,7 +2,7 @@
 ***
 
 
-Let's use the Tohoku dataset we saved in [[  ]].
+Let's use the Tohoku dataset we saved in [previously](Loading-events-from-IRIS-DMC).
 
     >> load tohoku_events_1day.mat
 
