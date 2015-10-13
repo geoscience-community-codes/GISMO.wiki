@@ -13,7 +13,7 @@
 
 ## Computation:
 ### [[Peak rate and maximum magnitude]]
-### [[b-values]]
+### [[b-values & magnitude of completeness]]
 
 ## [[Saving events to disk]]:
 
