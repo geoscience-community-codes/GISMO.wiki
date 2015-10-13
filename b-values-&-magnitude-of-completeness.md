@@ -5,7 +5,11 @@ Definitions:
 * b-value: the slope of a plot of the logarithm of the cumulative number of events against magnitude. A measure of the number of small earthquakes to larger earthquakes.
 
 * magnitude of completeness (Mc): all events with magnitude>=Mc are in the catalog. Below Mc, not all events are detected, and below the magnitude detection threshold, no events are captured.
- 
+
+Let's use the Tohoku dataset [we saved previously](Loading-events-from-IRIS-DMC).
+
+    >> load tohoku_events_1day.mat
+
 Use the bvalue method:
 
     >> eventsObject.bvalue()
