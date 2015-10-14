@@ -22,6 +22,6 @@ This should load 1441 events. What if we only want events within 20km of Redoubt
                   'subset_expression', 'deg2km(distance(lat, lon, redoubtLat, redoubtLon))<20.0');
        end
 
-Now there should be 1397 events. A lot better than 2! Let's save this dataset to a MAT file:
+Now there should be 1397 events. Let's save this dataset to a MAT file:
 
     >> catalogObject.save('avo_redoubt.mat')
