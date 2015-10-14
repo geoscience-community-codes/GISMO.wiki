@@ -1,7 +1,7 @@
 
 # [[What is GISMO?]]
 
-# Getting started
+# [[Getting started]]
 
 ## [[Requirements]]
 
