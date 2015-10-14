@@ -43,11 +43,11 @@ Save this file, then execute it:
 
 If you have installed GISMO correctly, the command:
 
-    >> which readCatalog
+    >> which readEvents
 
 should return:
 
-    /home/username/src/gismotools/GISMO/classes/catalog/readCatalog.m
+    /home/username/src/gismotools/GISMO/classes/Catalog/readEvents.m
 
 ### 2.4 Testing your installation
 
