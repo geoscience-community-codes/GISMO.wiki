@@ -3,7 +3,7 @@
 
 # [[Getting started]]
 
-## [[Requirements]](Getting_started#Requirements)
+## [[Requirements]]
 
 ## [[Downloading]]
 
@@ -16,10 +16,6 @@
 # [[Documentation]]
 
 # [[Tutorials]]
-
-# [[Cookbooks]]
-
-# [[Examples]]
 
 # [[Educational materials]]
 
