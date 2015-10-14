@@ -3,16 +3,6 @@
 
 # [[Getting started]]
 
-## [[Requirements]]
-
-## [[Downloading]]
-
-## [[Installation]]
-
-## [[Testing your installation]]
-
-## [[Stay informed]]
-
 # [[Documentation]]
 
 # [[Tutorials]]
