@@ -3,7 +3,7 @@
 
 # [[Getting started]]
 
-** [Requirements](Getting started#Requirements)
+## [Requirements](Getting started#Requirements)
 
 ## [[Downloading]]
 
