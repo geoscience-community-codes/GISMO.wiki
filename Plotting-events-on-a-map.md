@@ -17,3 +17,6 @@ Let's use the Tohoku dataset [we saved previously](Loading-events-from-IRIS-DMC)
     `>> eventsObject.plot3()`
 
 [[images/events.plot3.png]]
+
+
+[| &#x25BC; Download source code |](examples/plotting-events-on-a-map.m)
