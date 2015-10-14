@@ -1,4 +1,4 @@
-<font size=6>[Previous](Loading-events-from-IRIS-DMC) | [&#x25BC; Download source code](examples/plotting-events-on-a-map.m) | [Next](Plotting time series of events)</font>
+<font size=12>[Previous](Loading-events-from-IRIS-DMC) | [&#x25BC; Download source code](examples/plotting-events-on-a-map.m) | [Next](Plotting time series of events)</font>
 ***
 
 
