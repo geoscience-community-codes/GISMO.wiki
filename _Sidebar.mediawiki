@@ -3,9 +3,9 @@
 
 # [[Getting started]]
 
-# [[Documentation]]
-
 # [[Tutorials]]
+
+# [[Documentation]]
 
 # [[Educational materials]]
 
