@@ -1,4 +1,4 @@
-[[Loading-events-from-IRIS-DMC]] | [&#x25BC; Download source code](examples/plotting-events-on-a-map.m) | &rArr;[[Plotting-time-series-of-events]]
+[[Loading-events-from-IRIS-DMC]] &lArr; | [&#x25BC; Download source code](examples/plotting-events-on-a-map.m) | &rArr;[[Plotting-time-series-of-events]]
 ***
 
 
@@ -10,11 +10,11 @@ Let's use the Tohoku dataset [we saved previously](Loading-events-from-IRIS-DMC)
 
     `>> catalogObject.plot()`
 
-[[images/events.plot.png]]
+[[images/catalog.plot.png]]
 
 ### 3D-Hypocenters
 
     `>> catalogObject.plot3()`
 
-[[images/events.plot3.png]]
+[[images/catalog.plot3.png]]
 
