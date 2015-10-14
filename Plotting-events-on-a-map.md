@@ -1,4 +1,4 @@
-[[Loading-events-from-IRIS-DMC]] &lArr; | [&#x25BC; Download source code](examples/plotting-events-on-a-map.m) | &rArr;[[Plotting-time-series-of-events]]
+[[Reading-events-from-IRIS-DMC]] &lArr; | [&#x25BC; Download source code](examples/plotting-events-on-a-map.m) | &rArr;[[Plotting-time-series-of-events]]
 ***
 
 
