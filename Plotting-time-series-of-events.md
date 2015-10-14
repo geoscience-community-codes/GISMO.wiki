@@ -4,7 +4,7 @@ Let's use the Tohoku dataset we saved [previously](Reading-events-from-IRIS-DMC)
 
 ### Magnitude-time plot
 
-    `>> catalogObject.plot_time()`
+    >> catalogObject.plot_time()
 
 [[images/catalog.plot_time.png]]
 
@@ -19,4 +19,4 @@ For a quick plot of earthquakes per hour, we create an EventRate object and then
 
 [[images/eventrate.plot.png]]
 
-To see more of the things we can do with EventRate objects see [this Tutorial]().
+To see more of the things we can do with EventRate objects see [SCAFFOLD: this Tutorial]().
