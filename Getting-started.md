@@ -1,8 +1,8 @@
-### Requirements
+### 2.1 Requirements
 
 To use GISMO you will need MATLAB (at least which version?). Some of the code might be compatible with Octave, but this has not been tested.
 
-### Downloading
+### 2.2 Downloading
 
 If you use the version-control system [git](https://git-scm.com/), you can clone the GISMO repository with:
 
@@ -18,7 +18,7 @@ Move the gismotools directory to somewhere sensible, e.g.:
 
 from now on we will assume the directory is /home/username/src/gismotools
 
-### Installation
+### 2.3 Installation
 
 Let's assume your copy of GISMO is stored locally on your filesystem as /home/username/src/gismotools.
 
@@ -43,6 +43,8 @@ should return:
 
     /home/username/src/gismotools/GISMO/classes/catalog/readCatalog.m
 
-### Stay Informed
+### 2.4 Testing your installation
+
+### 2.5 Stay informed
 
 If you are using GISMO we strongly recommend you join the [GISMO Users mailing list] (https://groups.google.com/forum/?hl=en#!forum/gismotools). Any questions relating to GISMO can be posted there. 
