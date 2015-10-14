@@ -47,4 +47,4 @@ should return:
 
 ### 2.5 Stay informed
 
-If you are using GISMO we strongly recommend you join the [GISMO Users mailing list] (https://groups.google.com/forum/?hl=en#!forum/gismotools). Any questions relating to GISMO can be posted there. 
+If you are using GISMO we strongly recommend you join the [GISMO Users mailing list] (https://groups.google.com/forum/?hl=en#!forum/gismotools) group for advice and updates. Any questions relating to GISMO can be posted there. 
