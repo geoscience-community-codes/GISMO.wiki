@@ -22,7 +22,7 @@ And the two convenience parameters:
 
 Calls to readEvents() are like:
 
-catalogObject = readEvents(dataformat, 'param1', value1, ..., 'paramN', valueN)
+    >> catalogObject = readEvents(dataformat, 'param1', value1, ..., 'paramN', valueN)
 
 dataformat may be:
 
