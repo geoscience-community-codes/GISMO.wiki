@@ -1,24 +1,20 @@
 # The Waveform Class
 
-# The Catalog Class
-
+# [[The Catalog Class]]
 ## Reading events into a Catalog object:
+### [[The readEvents() function]]
 ### [[Reading events from IRIS DMC]]
 ### [[Reading events from an Antelope database]]
 ### [[Reading events from a Seisan database]]
-
 ## Plotting a Catalog object:
 ### [[Plotting events on a map]]
 ### [[Plotting time series of events]]
-
 ## Computation:
 ### [[Peak rate and maximum magnitude]]
 ### [[b-values & magnitude of completeness]]
-
 ## [[Writing a Catalog object to disk]]:
 
-# The EventRate Class
-
+# [[The EventRate Class]]
 ## [[Creating an EventRate object from a Catalog object]]
 ## [[Creating an EventRate object manually]]
 ## [[Plotting event rates and cumulative magnitude (energy release) rates]]
