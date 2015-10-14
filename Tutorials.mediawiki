@@ -15,9 +15,9 @@
 ## [[Writing a Catalog object to disk]]:
 
 # [[The EventRate Class]]
-This is for making plots of:
-* number of events per unit time
-* energy release / cumulative magnitude per unit time
+   This is for making plots of:
+   * number of events per unit time
+   * energy release / cumulative magnitude per unit time
 
 
 
