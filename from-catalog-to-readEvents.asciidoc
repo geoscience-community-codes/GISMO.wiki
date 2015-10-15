@@ -1,3 +1,6 @@
+
+
+
 function cobj = catalog(filepath, dataformat, varargin)
 -%CATALOG
 -% This is a "skin" added to provide a bridge between the old catalog class and the new catalog family of classes
