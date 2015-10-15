@@ -10,4 +10,6 @@ http://www.giseis.alaska.edu/Seis/EQ/tools/GISMO/
 
 http://giseis.alaska.edu/input/west/presentations/gi2008_correlation_toolbox.pdf
 
+<a href="http://131.247.211.166/tiki/tiki-index.php?page=Home">Geoscience Community Codes Wiki</a>
+
 This repository was migrated from [Google Code](http://code.google.com/p/gismotools) to GitHub on August 1st, 2015: prompted by shutdown of the Google Code service.
