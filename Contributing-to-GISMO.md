@@ -1,9 +1,9 @@
 
 Contents
-    1. Overview
-    2. Which code archive should I use?
-    3. Required elements
-    4. Recommended elements
+1. Overview
+1. Which code archive should I use?
+1. Required elements
+1. Recommended elements
 
 ## 1. OVERVIEW
 
@@ -52,4 +52,4 @@ Contributed codes should generally be written as functions or classes. There may
 To prevent namespace clashes, you are encouraged to make use of MATLAB packages. These are identified by a directory name that begins with "+". For example, an m-file called set_debug.m in the directory +debug is only known to the MATLAB interpreter if you explicitly call debug.set_debug(). This differentiates it from any other function on the MATLAB path called set_debug.
 
 * Classes
-Object-oriented MATLAB programming is encouraged. If you find yourself using a structure to aggregate related data, e.g. earthquake latitudes, longitudes, origin times, Ml, etc., you will find that a class is what you really want (e.g. the CATALOG class). Functions that operate on the structure become methods in your class. You will see that waveform, scnlobject and filterobject are examples of classes in GISMO that use the old-style of MATLAB class definition, where each method is in a separate m-file, and the directory name containing them begins with "@". The preferred style for class definitions now is to create a single m-file with all the methods defined within it (however, this can be cumbersome if you add a lot of methods to your class). Anyway, please feel free to use classes. Follow some of the examples in GISMO for guideance. 
+Object-oriented MATLAB programming is encouraged. If you find yourself using a structure to aggregate related data, e.g. earthquake latitudes, longitudes, origin times, Ml, etc., you will find that a class is what you really want (e.g. the CATALOG class). Functions that operate on the structure become methods in your class. You will see that waveform, scnlobject and filterobject are examples of classes in GISMO that use the old-style of MATLAB class definition, where each method is in a separate m-file, and the directory name containing them begins with "@". The preferred style for class definitions now is to create a single m-file with all the methods defined within it (however, this can be cumbersome if you add a lot of methods to your class). Anyway, please feel free to use classes. Follow some of the examples in GISMO for guidance. 
