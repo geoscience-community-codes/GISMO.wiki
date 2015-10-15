@@ -1,49 +1,23 @@
-Background:
-- Intro to MATLAB - easiest to learn/most powerful scientific/technical programming language with strong support for Matrix/Linear arithmetic, plotting, large number toolboxes etc., some generic, many discipline-specific, lots of code "out there" e.g. FileExchange
-- Intro to GISMO. Superset of waveform suite. How to get GISMO from github.com. What is an object? What are some of the things GISMO can do? Some examples of things we will learn to do in this course, without worrying about any of the details for now.
-- Intro to Seismic data: waveforms, catalogs, instrument responses, net-sta-loc-chan. Examples of each. Intro to channeltag.
-- Intro to digital time series: analog vs digital. analog to digital conversion. Sampling theorem, Nyquist frequency, aliasing.
-- IRIS web tools, e.g. Wilber3. IRIS web services, including traveltime. FDSN networks page. Irisfetch. (I guess you/Chad already have materials for these).
+### Summary
 
-Waveforms:
-- What is a waveform object?
-- What is a datasource object?
-- What is a channel tag object (relation to net.sta.loc.chan discussed before)?
-- Arrays/vectors of waveforms, channel tags
-- Getting waveform data from IRIS into GISMO. irisFetch.
-- Getting waveform data from local data sources: Seisan databases, Antelope databases, SAC (is there an easy way to add SEED/MiniSEED?)
-- Plotting, including helicorders, record sections etc.
-- Envelopes - why useful & how to calculate
-- Extracting, padding
-- other waveform methods we should showcase...?
+GISMO is an object-oriented toolbox for seismic data analysis, and a set of tutorials are being built around this. Students learn how to read seismic waveform and event catalog data either from local files or databases or from FDSN seismic data centers around the world, make a variety of timeseries and spatial plots that are commonly used in seismology to get an understanding of the data. Other topics covered are how to deal with missing data, filtering, instrument correction, spectral analysis, and STA/LTA event detection. More advanced topics include template matching and seismic swarm analysis using the cross-correlation class. Finally, some applications built using GISMO are highlighted. The goal is to equip students with the skills to build their own seismic data analysis workflows using GISMO, as an alternative to more cumbersome tools like SAC and Seisan. It assumed that students already have experience with MATLAB programming.
 
-Filtering & Spectral Analysis:
-- Getting instrument response data from IRIS into GISMO.
-- Getting instrument response data from RESP files, SACPZ files.
-- calibration constants / gains vs. frequency response function / transfer function, seismogram = convolution of source * path * site * instrument
-- Fourier analysis, delta pulse, step functions
-- pre-processing your waveforms: fillgaps, detrend, spike removal, calibration correction / full removal of instrument response
-- Filtering waveforms: filterobject (lowpass, highpass, bandpass), detrending, tapering/windowing (Bartlett, Hanning, Hamming, cosine etc.) & Gibbs phenomena (ringing) ,  handling missing data etc.
-- Removing the instrument response
-- Spectral analysis: amplitude_spectrum, spectralobject, spectrograms
+### Learning Goals
+This course is complementary to a course in Theoretical or Observational Seismology. It focuses on learning how to work with seismic data. The GISMO toolbox is written in MATLAB, and MATLAB code is used throughout the course to weave together various components of GISMO into workflows that demonstrate some of its capabilities, as well as highlight aspects of seismic data processing. The hope is that by making the GISMO toolbox and these teaching materials available, students and professors will have a much easier learning curve and may contribute new and improved code back, enhancing the GISMO toolbox further. 
 
-RSAM data:
-- turning waveform data into RSAM data
-- plotting RSAM data
-- loading/saving RSAM data, BOB binary files
+### Context for Use
+These teaching materials are aimed at senior undergraduate and graduate students in geophysics/seismology, and their professors. A typical teaching environment might be a computer lab equipped with a teaching computer + projector. Or anyone can use these materials to learn at their own pace. For students not familiar with MATLAB programming I find it useful to offer a short course on MATLAB Programming prior to this course. For example, I think it is useful for students to have mastered writing their own MATLAB functions.
 
-Catalogs:
-- Getting catalogs from IRIS into GISMO.
-- Getting catalogs from local data sources: Seisan databases, Antelope databases, hypoinverse, hypoellipse.
-- Exploring catalogs with eev, making time-depth, lat-lon, lat-depth, lat-lon plots, making eventrate (#events per unit time, or energy release per unit time) plots.
-- Computing / viewing RSAM data
+### [[Syllabus]]
 
-Correlation class:
-- what is a correlation object?
-- match filtering
-- tartan plots
-- loads of other stuff Mike already has in the cookbook...
+### Description and Teaching Materials
 
-Applications of GISMO - building your own workflows (really struggling on this part):
-- event detection from continuous waveform data?
-- load a catalog with arrivals, load corresponding waveform data, compute Wood-Anderson magnitudes?
+### Teaching Notes and Tips
+
+### Assessment
+
+### References and Resources
+https://github.com/giseislab/gismotools
+https://github.com/giseislab/gismotools/wiki
+
+
