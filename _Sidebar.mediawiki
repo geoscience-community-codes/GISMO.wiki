@@ -13,6 +13,6 @@
 
 # [[Educational materials]]
 
-# [[Future Development]]
+# [[Development]]
 
 # [[Links]]
