@@ -1,4 +1,3 @@
-
 Contents
 * Overview
 * Which code archive should I use?
@@ -15,21 +14,26 @@ The contributed motto is "It should just work" - C. Reyes
 
 ## 2. WHICH CONTRIBUTED ARCHIVE SHOULD I USE?
 
-** GISMO/contributed
+### GISMO/contributed
+
 The contributed archive contains codes that have widespread use and have as their only dependencies the core elements of the GISMO suite. Contributed codes may also depend on other contributed codes. This is encouraged for efficiency, though authors should understand that not all contributed codes have the same level of documentation, error handling or bug testing as the core products. 
 
-** GISMO/contributed_antelope
+### GISMO/contributed_antelope
+
 The contributed_antelope archive contains codes that may have widespread use and require access to the Antelope toolbox for Matlab in addition to GISMO tools. At startup, these tools are only added if the Antelope toolbox is already in the path.
 
-** GISMO/contributed_internal
+### GISMO/contributed_internal
+
 The contributed_internal archive contains codes that build on the GISMO suite but have additional requirements or functionality that limit their use to the GI, UAF or AVO.
 
 ## 3. REQUIRED ELEMENTS
 
 * Directory structure
+
 Each set of tools belongs in a contributed subdirectory with a descriptive name based on the functionality of the tools. In order to be included in the Matlab search path, all codes need to be in contributed subdirectories. Do not place files (including .txt, .doc, .pdf, etc.) directly in contributed/. This interferes with the startup routine and they may not be included in the path.
 
 * Documentation
+
 The success of the contributed GISMO code relies almost entirely on good documentation. Fortunately this is quite easy in Matlab. The only non-negotiable requirement for inclusion in the contributed archive is an unambiguous usage statement and a sufficiently detailed explanation of the input and output variables that others can actually use the code. This description must be written into the commented header of the M-files such that can be displayed by Matlab's HELP function. Several strongly suggested features of documentation are listed under the RECOMMENDED ELEMENT section.
 
 ## 4. RECOMMENDED ELEMENTS
@@ -44,12 +48,15 @@ In addition to the non-negotiable minimum requirements above, several simple fea
    - It goes without saying that comments embedded in the code will make it far easier for others to understand the exact procedure. 
 
 * Functions vs. scripts
+
 Contributed codes should generally be written as functions or classes. There may be limited situations where an M-script might make sense, though even these can usually be converted to functions with the addition of a simple function line at the top. The resulting code however is more robust because it is more fully encapsulated. Scripts require, and produce, variables with specific names. Functions can accept arbitrary names. Functions also avoid variable name confusion because their variable declarations are internal to the function.
 
 ## 5. PACKAGES AND CLASSES
 
 * Packages
+
 To prevent namespace clashes, you are encouraged to make use of MATLAB packages. These are identified by a directory name that begins with "+". For example, an m-file called set_debug.m in the directory +debug is only known to the MATLAB interpreter if you explicitly call debug.set_debug(). This differentiates it from any other function on the MATLAB path called set_debug.
 
 * Classes
+
 Object-oriented MATLAB programming is encouraged. If you find yourself using a structure to aggregate related data, e.g. earthquake latitudes, longitudes, origin times, Ml, etc., you will find that a class is what you really want (e.g. the CATALOG class). Functions that operate on the structure become methods in your class. You will see that waveform, scnlobject and filterobject are examples of classes in GISMO that use the old-style of MATLAB class definition, where each method is in a separate m-file, and the directory name containing them begins with "@". The preferred style for class definitions now is to create a single m-file with all the methods defined within it (however, this can be cumbersome if you add a lot of methods to your class). Anyway, please feel free to use classes. Follow some of the examples in GISMO for guidance. 
