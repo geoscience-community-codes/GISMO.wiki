@@ -8,6 +8,6 @@ If you have questions about GISMO functionality, or if you find bugs, please joi
 If you are interested in contributing to GISMO or becoming part of the development team (this would be great!) please email us directly. Thanks!
 
 Links: 
-### [[GISMO style guide]]
+* [[GISMO style guide]]
 
 
