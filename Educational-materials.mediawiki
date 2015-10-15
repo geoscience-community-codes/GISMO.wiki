@@ -1,3 +1,3 @@
 # [[Antelope-MATLAB Programming]]. University of South Florida, Fall 2014. 
-# [[Teaching Seismic Data Analysis with MATLAB and the GISMO toolbox]]. University of South Florida, in prep.
+# [[Teaching Seismic Data Analysis with the GISMO toolbox for MATLAB]]. University of South Florida, in prep.
 # [[Digital Time Series Analysis with MATLAB]]. University of South Florida, in prep.
