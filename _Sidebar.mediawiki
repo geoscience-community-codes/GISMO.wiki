@@ -3,6 +3,8 @@
 
 # [[Getting started]]
 
+# [[Contributing to GISMO]]
+
 # [[Tutorials]]
 
 # [[Documentation]]
