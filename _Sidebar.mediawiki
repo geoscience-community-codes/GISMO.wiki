@@ -3,7 +3,7 @@
 
 # [[Getting started]]
 
-# [[Historical development of GISMO]]
+# [[Historical development]]
 
 # [[Contributing to GISMO]]
 
