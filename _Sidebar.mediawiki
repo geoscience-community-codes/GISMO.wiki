@@ -3,6 +3,8 @@
 
 # [[Getting started]]
 
+# [[Historical development of GISMO]]
+
 # [[Contributing to GISMO]]
 
 # [[Tutorials]]
@@ -11,6 +13,6 @@
 
 # [[Educational materials]]
 
-# [[Development]]
+# [[Future Development]]
 
 # [[Links]]
