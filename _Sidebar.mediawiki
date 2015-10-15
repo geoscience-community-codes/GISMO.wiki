@@ -1,18 +1,8 @@
-
 # [[What is GISMO?]]
-
 # [[Getting started]]
-
-# [[Historical development]]
-
-# [[Contributing to GISMO]]
-
 # [[Tutorials]]
-
 # [[Documentation]]
-
 # [[Educational materials]]
-
+# [[Contributing to GISMO]]
 # [[Development]]
-
 # [[Links]]
