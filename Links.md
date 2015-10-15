@@ -6,4 +6,6 @@ The waveform suite, part of the GISMO toolbox, is also available for download fr
 
 <a href="http://kiska.giseis.alaska.edu/Input/celso/matlabweb/waveform_suite/waveform.html">waveform examples and help files can be found here</a>
 
+http://www.giseis.alaska.edu/Seis/EQ/tools/GISMO/
+
 This repository was migrated from [Google Code](http://code.google.com/p/gismotools) to GitHub on August 1st, 2015: prompted by shutdown of the Google Code service.
