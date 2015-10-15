@@ -1,9 +1,9 @@
 
 Contents
-1. Overview
-1. Which code archive should I use?
-1. Required elements
-1. Recommended elements
+* Overview
+* Which code archive should I use?
+* Required elements
+* Recommended elements
 
 ## 1. OVERVIEW
 
