@@ -1,3 +1,7 @@
+The EventRate class is for making plots of:
+   * number of events per unit time
+   * energy release / cumulative magnitude per unit time
+
 For a quick plot of earthquakes per hour, we create an eventrate object and then plot it. Here our binsize is 1/24 days, i.e. 1 hour.
 
     >> eventrateObject = catalogObject.eventrate('binsize', 1/24);
