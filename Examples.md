@@ -1,2 +1,2 @@
-[[scnlobject]]
+[[the_scnlobject_class]]
 
