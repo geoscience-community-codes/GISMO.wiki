@@ -7,27 +7,27 @@ To use GISMO you will need MATLAB (at least which version?). Some of the code mi
 
 If you use the version-control system [git](https://git-scm.com/), you can clone the GISMO repository with:
 
-    git clone git@github.com:giseislab/gismotools.git
+    git clone git@github.com:geoscience-community-codes/GISMO.git
 
-Otherwise, you can [download the Zip file](https://github.com/giseislab/gismotools/archive/master.zip) and unzip it.
+Otherwise, you can [download the Zip file](https://github.com/geoscience-community-codes/GISMO/archive/master.zip) and unzip it.
 
-Either way, you should now have a local directory 'gismotools'.
+Either way, you should now have a local directory 'GISMO'.
 
-Move the gismotools directory to somewhere sensible, e.g.:
+Move the GISMO directory to somewhere sensible, e.g.:
 
-    /home/username/src/gismotools 
+    /home/username/src/GISMO 
 
 on a Linux/Mac, or
 
-    \Users\username\src\gismotools 
+    \Users\username\src\GISMO 
 
 on Windows
 
-from now on we will assume the directory is /home/username/src/gismotools
+from now on we will assume the directory is /home/username/src/GISMO
 
 ### 2.3 Installation
 
-Let's assume your copy of GISMO is stored locally on your filesystem as /home/username/src/gismotools.
+Let's assume your copy of GISMO is stored locally on your filesystem as /home/username/src/GISMO.
 
 Start MATLAB. At the MATLAB prompt (>>), type:
 
@@ -35,7 +35,7 @@ Start MATLAB. At the MATLAB prompt (>>), type:
 
 This file may or may not already exist. If it does - add these two lines to the end. If not, the file will be blank, so just add these two lines:
 
-    addpath('/home/username/src/gismotools/GISMO')
+    addpath('/home/username/src/GISMO')
     startup_GISMO
 
 Save this file, then execute it:
@@ -48,7 +48,7 @@ If you have installed GISMO correctly, the command:
 
 should return:
 
-    /home/username/src/gismotools/GISMO/classes/Catalog/readEvents.m
+    /home/username/src/GISMO/classes/Catalog/readEvents.m
 
 ### 2.4 Testing your installation
 
