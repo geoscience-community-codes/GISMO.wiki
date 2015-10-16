@@ -1,4 +1,3 @@
-SCAFFOLD: needs updating upon move from giseislab/gismotools/gismo -> geoscience-community-codes/GISMO
 ### 2.1 Requirements
 
 To use GISMO you will need MATLAB (at least which version?). Some of the code might be compatible with Octave, but this has not been tested.
