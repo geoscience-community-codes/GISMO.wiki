@@ -1,6 +1,7 @@
 # [[What is GISMO?]]
 # [[Getting started]]
 # [[Tutorials]]
+# [[Examples]]
 # [[Documentation]]
 # [[Educational materials]]
 # [[Contributing to GISMO]]
