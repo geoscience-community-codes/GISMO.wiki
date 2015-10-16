@@ -135,4 +135,8 @@ w = 1 x 25 waveform object
 % --details of waveform displayed here--
 ```
 
+### External Links
+
+Here is an old cookbook for scnlobjects, hosted at the University of Alaska Faribanks Geophysical Institute Seismology Lab.  [scnlobject cookbook](http://kiska.giseis.alaska.edu/input/celso/matlabweb/waveform_suite/html/scnlcookbook.html)
+
 _This page has been ported with edits from_ http://kiska.giseis.alaska.edu/input/celso/matlabweb/waveform_suite/scnlobject.html
