@@ -1,11 +1,17 @@
-# The Waveform Class
+# [[The Waveform Class]]
+
+# [[The Trace and TraceData Classes]]
+
+# [[The Correlation Class]]
 
 # [[The Catalog Class]]
+
 ## Reading events into a Catalog object:
 ### [[The readEvents() function]]
 ### [[Reading events from IRIS DMC]]
 ### [[Reading events from an Antelope database]]
 ### [[Reading events from a Seisan database]]
+### [[Reading from a ZMap catalog data structure]]
 ## Plotting a Catalog object:
 ### [[Plotting events on a map]]
 ### [[Plotting time series of events]]
@@ -13,11 +19,12 @@
 ### [[Peak rate and maximum magnitude]]
 ### [[b-values & magnitude of completeness]]
 ## [[Writing a Catalog object to disk]]:
+### [[Writing to a ZMap catalog data structure]]
 
 # [[The EventRate Class]]
 
 
-
+<hr/>
 NOTE: Tutorials are under development - we just started writing them. Aim is something like the ObsPy tutorials, which are fairly atomic. Each tutorial could contain:
 * preamble: objectives of this tutorial & commands you will learn to use
 * each tutorial section should have a link to downloadable the code
