@@ -1,5 +1,3 @@
-#The Waveform class
-
 **`Waveform` is being replaced by [[Trace]] which provides similar functionality, but has been rewritten to take advantage of MATLAB's newer features**
 
 _Information on this page was ported from:_ http://kiska.giseis.alaska.edu/input/celso/matlabweb/waveform_suite/waveform.html
