@@ -1,37 +1,38 @@
-## [[The Waveform Suite]]
+## 1. [[The Waveform Suite]]
 Classes:
 * [[waveform|the-waveform-class]]
 * [[datasource|the-datasource-class]]
 * [[scnlobject|the-scnlobject-class]]
 * [[correlation|The Correlation Class]]
 
-## A modern replacement for The Waveform Suite:
+## 2. A modern replacement for The Waveform Suite:
 Classes:
 * [[Trace|the-Trace-class]]
 * [[TraceData|the-TraceData-class]]
-* [[Migrating from waveform to Trace|]]
 
-## Visualization and processing of seismic event catalogs
+### [[Migrating from waveform to Trace|]]
+
+## 3. Visualization and processing of seismic event catalogs
 Classes:
 * [[The Catalog Class]]
 * [[The EventRate Class]]
 
-### Reading events into a Catalog object:
+### 3.1 Reading events into a Catalog object:
 * [[The readEvents() function]]
 * [[Reading events from IRIS DMC]]
 * [[Reading events from an Antelope database]]
 * [[Reading events from a Seisan database]]
 * [[Reading from a ZMap catalog data structure]]
 
-### Plotting a Catalog object:
+### 3.2 Plotting a Catalog object:
 * [[Plotting events on a map]]
 * [[Plotting time series of events]]
 
-### Computation:
+### 3.3 Computation:
 * [[Peak rate and maximum magnitude]]
 * [[b-values & magnitude of completeness]]
 
-### [[Writing a Catalog object to disk]]:
+### 3.4 [[Writing a Catalog object to disk]]:
 * [[Writing to a ZMap catalog data structure]]
 
 
