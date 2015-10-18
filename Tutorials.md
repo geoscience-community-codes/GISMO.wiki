@@ -45,7 +45,7 @@ NOTE: Tutorials are under development - we just started writing them. Aim is som
 * link to a longer examples - an actual real workflow to accomplish a useful scientific task
 * use anchors to make multi-subject pages:
 
-    [[mylink|Page#title-of-section]]
+      `[[mylink|Page#title-of-section]]`
 
 Perhaps the terminology is backwards - examples could be the short usage like ObsPy tutorials, and tutorials could be longer examples. Think about this. It might be good to embed examples directly within the relevant section of the Tutorials menu, e.g.
 
