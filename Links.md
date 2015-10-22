@@ -1,4 +1,4 @@
-<a href="http://giseislab.github.io/gismotools/">Project website</a>
+<a href="http://geoscience-community-codes.github.io/GISMO/">Project website</a>
 
 <a href="http://www.giseis.alaska.edu/Seis/EQ/tools/GISMO/">Legacy website</a>
 
