@@ -18,6 +18,7 @@ These teaching materials are aimed at senior undergraduate and graduate students
 
 ### References and Resources
 https://github.com/geoscience-community-codes/GISMO
+
 https://github.com/geoscience-community-codes/GISMO/wiki
 
 ### What's in a name?
