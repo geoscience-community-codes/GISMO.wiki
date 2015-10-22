@@ -17,8 +17,8 @@ These teaching materials are aimed at senior undergraduate and graduate students
 ### Assessment
 
 ### References and Resources
-https://github.com/giseislab/gismotools
-https://github.com/giseislab/gismotools/wiki
+https://github.com/geoscience-community-codes/GISMO
+https://github.com/geoscience-community-codes/GISMO/wiki
 
 ### What's in a name?
 GISMO originally stood for Geophysical Institute Seismic Matlab Objects. Now it stands for Geophysical Investigation in Seismology with Matlab Objects.
