@@ -21,6 +21,8 @@ https://github.com/geoscience-community-codes/GISMO
 
 https://github.com/geoscience-community-codes/GISMO/wiki
 
+http://serc.carleton.edu/dev/NAGTWorkshops/data_models/matlab15/activities/115068.html
+
 ### What's in a name?
 GISMO originally stood for Geophysical Institute Seismic Matlab Objects. Now it stands for Geophysical Investigation in Seismology with Matlab Objects.
 
