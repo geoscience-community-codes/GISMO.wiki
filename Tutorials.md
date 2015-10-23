@@ -10,7 +10,7 @@ Classes:
 * [[Trace|the-Trace-class]]
 * [[TraceData|the-TraceData-class]]
 
-### 2.1 [[Migrating from waveform to Trace|]]
+### 2.1 [[Trace-for-waveform-users|]]
 
 ## 3. Visualization and processing of seismic event catalogs
 Classes:
