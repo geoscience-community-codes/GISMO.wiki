@@ -17,7 +17,7 @@ Classes:
 * [[The Catalog Class]]
 * [[The EventRate Class]]
 
-### [3.1 Reading events into a Catalog object:](https://geoscience-community-codes.github.io/GISMO/readingEventsIntoACatalogObject.html)
+### [3.1 Reading events into a Catalog object:](https://geoscience-community-codes.github.io/GISMO/tutorials/html/readingEventsIntoACatalogObject.html)
 * [[The readEvents() function]]
 * [[Reading events from IRIS DMC]]
 * [[Reading events from an Antelope database]]
