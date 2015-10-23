@@ -1,4 +1,4 @@
-The both [[Trace]] and [[waveform]] classes contains the following types of data:
+Both [[Trace]] and [[waveform]] classes contains the following types of data:
 * channel information
 * sequence of data
 * sample rate
