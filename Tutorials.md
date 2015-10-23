@@ -17,7 +17,7 @@ Classes:
 * [[The Catalog Class]]
 * [[The EventRate Class]]
 
-### [3.1 Reading events into a Catalog object:](https://github.com/geoscience-community-codes/GISMO/blob/gh-pages/readingEventsIntoACatalogObject.html)
+### [3.1 Reading events into a Catalog object:](https://geoscience-community-codes.github.io/GISMO/readingEventsIntoACatalogObject.html)
 * [[The readEvents() function]]
 * [[Reading events from IRIS DMC]]
 * [[Reading events from an Antelope database]]
@@ -50,4 +50,3 @@ NOTE: Tutorials are under development - we just started writing them. Aim is som
 Perhaps the terminology is backwards - examples could be the short usage like ObsPy tutorials, and tutorials could be longer examples. Think about this. It might be good to embed examples directly within the relevant section of the Tutorials menu, e.g.
 
 "Example 1: Detect swarms in demo database from Redoubt volcano"
-
