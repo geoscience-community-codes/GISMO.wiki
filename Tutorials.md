@@ -12,7 +12,7 @@ Classes:
 
 ### 2.1 [[Trace-for-waveform-users|]]
 
-## 3. Visualization and processing of seismic event catalogs
+## [3. Visualization and processing of seismic event catalogs](https://geoscience-community-codes.github.io/GISMO/tutorials/html/Catalog_cookbook.html)
 Classes:
 * [[The Catalog Class]]
 * [[The EventRate Class]]
