@@ -82,12 +82,12 @@ To prevent namespace clashes, you are encouraged to make use of MATLAB packages.
 
 Object-oriented MATLAB programming is encouraged. If you find yourself using a structure to aggregate related data, e.g. earthquake latitudes, longitudes, origin times, Ml, etc., you will find that a class is what you really want (e.g. the Catalog class). Functions that operate on the structure become methods in your class. You will see that waveform, scnlobject and filterobject are examples of classes in GISMO that use the old-style of MATLAB class definition, where each method is in a separate m-file, and the directory name containing them begins with "@". The modern way of writing classes is to use the classdef statement. A simple example of a class is given [here](http://www.mathworks.com/help/matlab/matlab_oop/getting-familiar-with-classes.html). Follow some of the examples in GISMO for guidance. 
 
-## NAMING CONVENTIONS
+## FILE/FOLDER NAMING CONVENTIONS
 
 Follow the MATLAB style guide, the following naming conventions are encouraged:
 
-* Classes: use CamelCase, e.g. "EventRate", "SeismicTrace", "Catalog". Class name must be same as M-filename, e.g. the Catalog class is defined in a file called Catalog.m.
+* *Class M-files*: use CamelCase, e.g. "EventRate", "SeismicTrace", "Catalog". Class name must be same as M-filename, e.g. the Catalog class is defined in a file called Catalog.m.
 
-* Packages: use lowercase, e.g. "+debug", "+unittest", "+magnitude"
+* *Packages*: use lowercase, e.g. "+debug", "+unittest", "+magnitude"
 
-* Function M-files: use lowercase, not CamelCase. Where names are long, use "-", e.g. db_get_origins.m.
+* *Function M-files*: use lowercase, not CamelCase. Where names are long, use "-", e.g. db_get_origins.m.
