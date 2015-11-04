@@ -1,6 +1,6 @@
 Contents
 * Overview
-* Which code archive should I use?
+* Which contributed archive should I use?
 * Required elements
 * Recommended elements
 * Packages and Classes
