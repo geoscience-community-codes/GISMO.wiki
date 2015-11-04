@@ -1,19 +1,29 @@
 Contents
 * Overview
-* Which contributed archive should I use?
+* Which contributed archive should I add to?
 * Required elements
 * Recommended elements
 * Packages and Classes
+* Naming conventions
 
 ## 1. OVERVIEW
 
-The core tools in the GISMO suite have been designed more as building blocks than production software. The emphasis has been on designing robust tools to handle the routine manipulations of seismic data in a standardized fashion. The entire purpose of the project has been to provide the tools to allow users to develop more glamorous products without concerning themselves with the underlying "bookkeeping" inherent with reading (and writing) seismic waveform data, different event catalog formats, instrument responses etc. The contributed archives are designed to help users share higher level developments that built on the same foundation. When a code is of possible use by a wider audience (not project-specific), we strongly encourage users to become contributors and add these codes to the contributed archives. 
+The directory structure of GISMO is:
+
+    classes/                 - a set of core classes
+    contributed/             - contributed codes that depend only on the core classes & MATLAB toolboxes
+    contributed_antelope/    - contributed codes that also require Antelope
+    contributed_uaf/         - contributed codes that are likely only of use at the University of Alaska Fairbanks
+
+The core classes are developed & maintained by GISMO's development team. They handle the basics of loading seismic waveform, catalog and instrument response data from a variety of different formats, e.g. SAC, MiniSEED, Seisan, Antelope. Simple visualization and processing of these data is also supported. The core classes have been designed more as building blocks than application software. The emphasis has been on designing robust tools to handle the routine manipulations of seismic data in a standardized fashion. These allow users to develop more glamorous products without concerning themselves with the underlying "bookkeeping" inherent with reading (and writing) seismic waveform data, different event catalog formats, instrument responses etc.  
+
+The contributed archives come from the GISMO user community. They may be written as functions, packages or classes. The contributed archives are designed to help users share higher level developments that built on the same foundation. When a code is of possible use by a wider audience (not project-specific), we strongly encourage users to become contributors and add these codes to the contributed archives.
 
 This document provides a description of standard protocols for contributed software in the GISMO suite. The REQUIRED category describes the minimum standards for all contributed code. The RECOMMENDED category describes styles and features that are suggested, but not required. The contributed archive is self-policing, or at least follows the honor system. But the motivation for agreeing to a common set of protocols (even if they are not the best protocols) is to create an intuitive and self-consistent codebase that can be used by a wide audience without having to understand the inner workings of the archive.
 
 The contributed motto is "It should just work" - C. Reyes
 
-## 2. WHICH CONTRIBUTED ARCHIVE SHOULD I USE?
+## 2. WHICH CONTRIBUTED ARCHIVE SHOULD I ADD TO?
 
 ### GISMO/contributed
 
@@ -70,4 +80,14 @@ To prevent namespace clashes, you are encouraged to make use of MATLAB packages.
 
 ### Classes
 
-Object-oriented MATLAB programming is encouraged. If you find yourself using a structure to aggregate related data, e.g. earthquake latitudes, longitudes, origin times, Ml, etc., you will find that a class is what you really want (e.g. the CATALOG class). Functions that operate on the structure become methods in your class. You will see that waveform, scnlobject and filterobject are examples of classes in GISMO that use the old-style of MATLAB class definition, where each method is in a separate m-file, and the directory name containing them begins with "@". A simple example of a class is given [here](http://www.mathworks.com/help/matlab/matlab_oop/getting-familiar-with-classes.html). Anyway, please feel free to use classes. Follow some of the examples in GISMO for guidance. 
+Object-oriented MATLAB programming is encouraged. If you find yourself using a structure to aggregate related data, e.g. earthquake latitudes, longitudes, origin times, Ml, etc., you will find that a class is what you really want (e.g. the Catalog class). Functions that operate on the structure become methods in your class. You will see that waveform, scnlobject and filterobject are examples of classes in GISMO that use the old-style of MATLAB class definition, where each method is in a separate m-file, and the directory name containing them begins with "@". The modern way of writing classes is to use the classdef statement. A simple example of a class is given [here](http://www.mathworks.com/help/matlab/matlab_oop/getting-familiar-with-classes.html). Follow some of the examples in GISMO for guidance. 
+
+## NAMING CONVENTIONS
+
+Follow the MATLAB style guide, the following naming conventions are encouraged:
+
+* Classes: use CamelCase, e.g. "EventRate", "SeismicTrace", "Catalog". Class name must be same as M-filename, e.g. the Catalog class is defined in a file called Catalog.m.
+
+* Packages: use lowercase, e.g. "+debug", "+unittest", "+magnitude"
+
+* Function M-files: use lowercase, not CamelCase. Where names are long, use "-", e.g. db_get_origins.m.
