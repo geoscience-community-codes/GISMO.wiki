@@ -86,8 +86,8 @@ Object-oriented MATLAB programming is encouraged. If you find yourself using a s
 
 Follow the MATLAB style guide, the following naming conventions are encouraged:
 
-* *Class M-files*: use CamelCase, e.g. "EventRate", "SeismicTrace", "Catalog". Class name must be same as M-filename, e.g. the Catalog class is defined in a file called Catalog.m.
+* **Class M-files**: use CamelCase, e.g. "EventRate", "SeismicTrace", "Catalog". Class name must be same as M-filename, e.g. the Catalog class is defined in a file called Catalog.m.
 
-* *Packages*: use lowercase, e.g. "+debug", "+unittest", "+magnitude"
+* **Packages**: use lowercase, e.g. "+debug", "+unittest", "+magnitude"
 
-* *Function M-files*: use lowercase, not CamelCase. Where names are long, use "-", e.g. db_get_origins.m.
+* **Function M-files**: use lowercase, not CamelCase. Where names are long, use "-", e.g. db_get_origins.m.
