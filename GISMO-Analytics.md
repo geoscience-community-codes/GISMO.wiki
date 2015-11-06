@@ -10,12 +10,12 @@ Accurate analytics - e.g. web traffic data, number of downloads etc - do not exi
 * The GISMO mailing list has had the following number of new members by year (duplicates removed):
 
     2009 - 26<br/>
-    2010 - 35
-    2011 - 44
-    2012 - 69
-    2013 - 20
-    2014 - 19
-    2015 - 41
+    2010 - 35<br/>
+    2011 - 44<br/>
+    2012 - 69<br/>
+    2013 - 20<br/>
+    2014 - 19<br/>
+    2015 - 41<br/>
 
 254 total, but only 168 currently receive emails.
 
