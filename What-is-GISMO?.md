@@ -1,4 +1,4 @@
-GISMO is an open-source MATLAB toolbox for seismic data analysis. In particular, GISMO provides an [[object-oriented]] framework for the analysis of seismic waveform and event catalog data. 
+GISMO is an open-source MATLAB toolbox for seismic data analysis. In particular, GISMO provides an [[object-oriented]] framework for building research codes to analyse of seismic waveform/trace data, event catalog data, apply instrument responses etc.
 
 GISMO provides parsers for common seismic waveform (e.g. SAC, Seisan, Antelope/Datascope - Miniseed will be added soon) and catalog file formats (Seisan, Antelope/Datascope - hypoellipse and hypoinverse will be added soon), and also wraps the irisfetch.m program to fetch waveform and catalog data directly from the IRIS Data Management Center.
 
