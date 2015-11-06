@@ -7,4 +7,5 @@
 # [[Educational materials]]
 # [[Future Development]]
 # [[Contributing to GISMO]]
+# [[GISMO Analytics]]
 # [[Links]]
