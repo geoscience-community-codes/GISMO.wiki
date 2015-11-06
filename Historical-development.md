@@ -6,5 +6,5 @@ GISMO is an assemblage which bundles @waveform and @correlation and more recent 
 
 We believe strongly in the code, and in the shared development afforded by GISMO. We encourage wide use of the code and feedback is always welcomed. If you find yourself writing general codes that would be of interest to other users, we encourage you to read the page [[Contributing to GISMO]] and [[Contact the GISMO managers]].
 
-- Mike West 2007 (updated by G. Thompson 2015)
+-- Mike West 2007 (updated by G. Thompson 2015)
 
