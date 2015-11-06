@@ -12,29 +12,10 @@ Classes:
 
 ### 2.1 [[Trace-for-waveform-users|]]
 
-## [3. Visualization and processing of seismic event catalogs](https://geoscience-community-codes.github.io/GISMO/tutorials/html/Catalog_cookbook.html)
+## 3. Seismic event catalogs
 Classes:
-* [[The Catalog Class]]
-* [[The EventRate Class]]
-
-### [3.1 Reading events into a Catalog object:](https://geoscience-community-codes.github.io/GISMO/tutorials/html/readingEventsIntoACatalogObject.html)
-* [[The readEvents() function]]
-* [[Reading events from IRIS DMC]]
-* [[Reading events from an Antelope database]]
-* [[Reading events from a Seisan database]]
-* [[Reading from a ZMap catalog data structure]]
-
-### 3.2 Plotting a Catalog object:
-* [[Plotting events on a map]]
-* [[Plotting time series of events]]
-
-### 3.3 Computation:
-* [[Peak rate and maximum magnitude]]
-* [[b-values & magnitude of completeness]]
-
-### 3.4 [[Writing a Catalog object to disk]]:
-* [[Writing to a ZMap catalog data structure]]
-
+* [The Catalog Class](https://geoscience-community-codes.github.io/GISMO/tutorials/Catalog/cookbook.html)
+* [The EventRate Class](https://geoscience-community-codes.github.io/GISMO/tutorials/EventRate/cookbook.html)
 
 
 <hr/>
