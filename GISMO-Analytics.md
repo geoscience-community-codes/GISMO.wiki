@@ -18,7 +18,3 @@ Accurate analytics - e.g. web traffic data, number of downloads etc - do not exi
     2015 - 41<br/>
 
 254 total, but only 168 currently receive emails.
-
-
-
-It'll be interesting to see if these numbers pick up once we announce the upgrade, improve documentation, etc. The biggest phase of GISMO development previously was 2012 (see this graph), the year we had the most new subscribers. 
