@@ -14,8 +14,18 @@ Classes:
 
 ## 3. Seismic event catalogs
 Classes:
-* [The Catalog Class](https://geoscience-community-codes.github.io/GISMO/tutorials/Catalog/cookbook.html)
-* [The EventRate Class](https://geoscience-community-codes.github.io/GISMO/tutorials/EventRate/cookbook.html)
+* [Catalog](https://geoscience-community-codes.github.io/GISMO/tutorials/Catalog/cookbook.html)
+* [EventRate](https://geoscience-community-codes.github.io/GISMO/tutorials/EventRate/cookbook.html)
+* [Arrival]
+
+## 4. Instrument response data
+Classes:
+* [sacpz]
+* [response]
+
+## 5. RSAM data
+Classes:
+* [rsam]
 
 
 <hr/>
@@ -24,10 +34,16 @@ NOTE: Tutorials are under development - we just started writing them. Aim is som
 * each tutorial section should have a link to downloadable the code
 * navigation to previous and next topics?
 * link to a longer examples - an actual real workflow to accomplish a useful scientific task
-* use anchors to make multi-subject pages:
 
-      `[[mylink|Page#title-of-section]]`
+Current direction is just to include inside each class (and perhaps each package) a cookbook function which can be "published" to produce an HTML tutorial page, which is then added to the gh-pages branch so it can be linked under the wiki.
 
 Perhaps the terminology is backwards - examples could be the short usage like ObsPy tutorials, and tutorials could be longer examples. Think about this. It might be good to embed examples directly within the relevant section of the Tutorials menu, e.g.
 
 "Example 1: Detect swarms in demo database from Redoubt volcano"
+
+Celso's tips:
+* use anchors to make multi-subject pages:
+
+      `[[mylink|Page#title-of-section]]`
+
+
