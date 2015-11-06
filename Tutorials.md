@@ -1,5 +1,6 @@
 ### 1. [[The Waveform Suite]] 
 (This is being phased out in favor of the SeismicTrace toolkit, see below...)
+
 Classes:
 * [[waveform|the-waveform-class]]
 * [[datasource|the-datasource-class]]
@@ -8,6 +9,7 @@ Classes:
 
 ### 2. SeismicTrace
 <b>A modern replacement for The Waveform Suite</b>
+
 Classes:
 * [[Trace|the-Trace-class]]
 * [[TraceData|the-TraceData-class]]
