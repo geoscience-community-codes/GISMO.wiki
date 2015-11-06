@@ -1,18 +1,18 @@
-## 1. [[The Waveform Suite]]
+### 1. [[The Waveform Suite]]
 Classes:
 * [[waveform|the-waveform-class]]
 * [[datasource|the-datasource-class]]
 * [[scnlobject|the-scnlobject-class]]
 * [[correlation|The Correlation Class]]
 
-## 2. A modern replacement for The Waveform Suite:
+### 2. A modern replacement for The Waveform Suite:
 Classes:
 * [[Trace|the-Trace-class]]
 * [[TraceData|the-TraceData-class]]
 
-### 2.1 [[Trace-for-waveform-users|]]
+#### 2.1 [[Trace-for-waveform-users|]]
 
-## 3. Seismic event catalogs
+### 3. Seismic event catalogs
 Classes:
 * [Catalog](https://geoscience-community-codes.github.io/GISMO/tutorials/Catalog/cookbook.html)
 * [EventRate](https://geoscience-community-codes.github.io/GISMO/tutorials/EventRate/cookbook.html)
