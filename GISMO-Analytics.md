@@ -10,7 +10,9 @@ Accurate analytics - e.g. web traffic data, number of downloads etc - do not exi
 * The GISMO mailing list has had the following number of new members by year (duplicates removed):
 
     2009 - 26
+
     2010 - 35
+
     2011 - 44
     2012 - 69
     2013 - 20
