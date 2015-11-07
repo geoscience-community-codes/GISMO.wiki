@@ -32,13 +32,6 @@ Browse an extensive [[waveform tutorial]] and a [[primer on object-oriented prog
 
 Within these pages you'll find information to get you up and running with [[the Waveform Suite]]. The Waveform Suite is a collection of MATLAB classes that work together to speed up and simplify the import and manipulation of time-series data. Originally conceived to manipulate seismic data, it may be applied to any regularly sampled time-series data that is associated with a location.
 
-The waveform object:
-
-* makes playing with data easier by automating the tedious aspects of data manipulation
-* makes programs more stable by ensuring proper data typing
-* makes code more portable by reading multiple formats and functioning on multiple systems
-* makes troubleshooting faster by providing more detailed messages and warnings
-
 ## Creating a Waveform
 
 Generic information about the waveform constructor class
