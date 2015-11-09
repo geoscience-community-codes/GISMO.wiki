@@ -54,7 +54,7 @@ A list of citations to the GISMO toolbox (including the waveform suite) - not co
 **2015:**
 <ul>
 <li><a href="http://www.sciencedirect.com/science/article/pii/S0013795215001234">Zimmer & Sitar, 2015. Detection and location of rock falls using seismic and infrasound sensors.</a></li>
-<li><a href="http://link.springer.com/article/10.1007/s40328-014-0078-0">Kiszely & Gyori, 2015. Separation of quarry blasts from the aftershock sequence of the Oroszlany (Hungary) Jnuary 29, 2011 ML=4.5.</a></li>
+<li><a href="http://link.springer.com/article/10.1007/s40328-014-0078-0">Kiszely & Gyori, 2015. Separation of quarry blasts from the aftershock sequence of the Oroszlany (Hungary) January 29, 2011 ML=4.5.</a></li>
 <li><a href="http://onlinelibrary.wiley.com/doi/10.1002/2015GL063455/full">Schultz et al., 2015. Hydraulic fracturing and the Crooked Lake Sequences. Insights gleaned from regional seismic networks.</a></li>
 <li><a href="http://www.bssaonline.org/content/105/4/2081.short">Tape et al., 2015. Transtensional Tectonics of the Minto Flats Fault Zone and Nenana Basin, Central Alaska.</a></li>
 </ul>
