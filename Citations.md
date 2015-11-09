@@ -1,4 +1,4 @@
-<h3>Citations to GISMO</h3>
+
 <ul>
 
 <li><a href="http://srl.geoscienceworld.org/content/82/1/104.short">Reyes & West, 2011. The Waveform Suite: A Robust Platform for Manipulating Waveforms in MATLAB</a></li>
@@ -9,7 +9,7 @@
 
 <li><a href="http://onlinelibrary.wiley.com/doi/10.1029/2011JF002259/full">Mikesell et al., 2012. Monitoring glacier surface seismicity in time and space using Rayleigh waves</a></li>
 
-<li><a href="doi:10.1016/j.jvolgeores.2012.12.015">West, M.E, 2013. Recent eruptions at Bezymianny volcano - a seismological comparison.</a></li>
+<li><a href="http://kiska.giseis.alaska.edu/input/west/papers/2013_jvgr_recent_bezymianny.pdf">West, M.E, 2013. Recent eruptions at Bezymianny volcano - a seismological comparison.</a></li>
 
 <li><a href="http://fallmeeting.agu.org/2012/files/2012/12/AGU_Reyes2012.pdf">Reyes et al., 2012. Using IRIS DMC data in your research workflow.</a></li>
 
