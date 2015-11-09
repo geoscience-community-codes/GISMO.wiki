@@ -8,4 +8,5 @@
 # [[Future Development]]
 # [[Contributing to GISMO]]
 # [[GISMO Analytics]]
+# [[Citations]]
 # [[Links]]
