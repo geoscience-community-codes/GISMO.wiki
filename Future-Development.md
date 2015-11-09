@@ -1,3 +1,13 @@
+Support is being added to:
+<ul>
+<li> correct waveform data for instrument responses retrieved from IRIS DMC and local files
+<li> load waveforms corresponding to arrival times in a catalog
+<li> compute magnitudes
+<li> generate catalogs via STA/LTA event detection and match filtering on continuous waveform data
+<li> locate the source of seismic signals based on arrival times and signal amplitude (using a grid search)
+</ul>
+<hr/>
+
 Celso's notes:
 * Re-engineering the Waveform Suite - a [[roadmap]]
 * [[datasource-rethink]]
