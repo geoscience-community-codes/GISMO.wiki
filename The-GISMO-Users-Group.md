@@ -1,0 +1,8 @@
+The whole point about the GISMO project is to create community code for seismic data analysis. So join the GISMO Users Group and post your comments, your questions, your ideas, your code - anything related to seismic data analysis in MATLAB (or Octave). It is a welcoming community so do not be afraid to post novice questions.
+
+Currently the GISMO Users Group is a Google Groups group. I think you can sign up with any email account, but for full functionality you need a Google Mail account. Send us a join request at:
+
+https://groups.google.com/forum/?hl=en#!forum/gismotools
+
+When you ask to join, tell us something about where you are or why you are interested in GISMO, so we know you are a real user.
+
