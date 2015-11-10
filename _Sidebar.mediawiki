@@ -8,6 +8,7 @@
 # [[Educational materials]]
 # [[Future Development]]
 # [[Contributing to GISMO]]
+# [[Reporting errors & bugs: Issues]]
 # [[GISMO Analytics]]
 # [[Citations]]
 # [[Links]]
