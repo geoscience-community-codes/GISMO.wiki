@@ -8,9 +8,9 @@ If you use the version-control system [git](https://git-scm.com/), you can clone
 
     git clone git@github.com:geoscience-community-codes/GISMO.git
 
-Otherwise, you can [download the Zip file](https://github.com/geoscience-community-codes/GISMO/archive/master.zip) and unzip it.
+Otherwise, you can download GISMO as a [zip file](https://github.com/geoscience-community-codes/GISMO/zipball/master) or a [tar ball](https://github.com/geoscience-community-codes/GISMO/tarball/master) and extract it.
 
-Either way, you should now have a local directory 'GISMO'.
+Either way, you should end up have a local directory 'GISMO'.
 
 Move the GISMO directory to somewhere sensible, e.g.:
 
