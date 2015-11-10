@@ -9,7 +9,7 @@ To help other GISMO users - including the developers - solve your GISMO problem,
 - your version of MATLAB (e.g. 2014a)
 - your operating system (MacOS, Linux, Windows)
 
-*we'll add an example here soon*
+*we'll add an example here soon...*
 
 ***
 
