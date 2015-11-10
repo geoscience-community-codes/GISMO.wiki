@@ -1,4 +1,4 @@
-Bugs/errors/issues with GISMO can be reported via the GISMO Users Group electronic mailing list. Alternatively, issues can be posted directly [here](https://github.com/geoscience-community-codes/GISMO/issues).
+Bugs/errors/issues with GISMO can be reported via the [GISMO Users Group](https://groups.google.com/forum/?hl=en#!forum/gismotools). Alternatively, issues can be posted directly [here](https://github.com/geoscience-community-codes/GISMO/issues).
 
 To help other GISMO users - including the developers - solve your GISMO problem, please attempt to make your problem as reproducible as possible. Include:
 
