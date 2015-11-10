@@ -6,6 +6,9 @@ Support is being added to:
 <li> generate catalogs via STA/LTA event detection and match filtering on continuous waveform data
 <li> locate the source of seismic signals based on arrival times and signal amplitude (using a grid search)
 </ul>
+
+<p><a href="https://github.com/geoscience-community-codes/GISMO/releases">Tagging new releases</a></p>
+
 <hr/>
 
 Celso's notes:
