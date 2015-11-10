@@ -1,4 +1,4 @@
-Support is being added to:
+Possible extensions to GISMO core include:
 <ul>
 <li> correct waveform data for instrument responses retrieved from IRIS DMC and local files
 <li> load waveforms corresponding to arrival times in a catalog
@@ -7,7 +7,12 @@ Support is being added to:
 <li> locate the source of seismic signals based on arrival times and signal amplitude (using a grid search)
 </ul>
 
-<p><a href="https://github.com/geoscience-community-codes/GISMO/releases">Tagging new releases</a></p>
+<hr/>
+
+<p>Developers Guide</p>
+<ul>
+<li><a href="https://github.com/geoscience-community-codes/GISMO/releases">Tagging new releases</a></li>
+</ul>
 
 <hr/>
 
