@@ -1,6 +1,6 @@
 ### 2.1 Requirements
 
-To use GISMO you will need [MATLAB](http://uk.mathworks.com/products/matlab) (we recommend version 2014a or above, including the Signal Processing and Statistics toolboxes). Some of the code is compatible with [Octave](http://www.gnu.org/software/octave/) (and earlier versions of MATLAB), but this is not guaranteed. Note that on MacOs, Octave does not yet support "classdef".
+To use GISMO you will need [MATLAB](http://uk.mathworks.com/products/matlab) (we recommend version 2014a or above, including the Signal Processing and Statistics toolboxes). Some of the code is compatible with [Octave](http://www.gnu.org/software/octave/) (and earlier versions of MATLAB), but this is not guaranteed. Note that on MacOS-X, Octave does not yet support "classdef".
 
 ### 2.2 Downloading
 
