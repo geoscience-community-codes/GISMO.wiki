@@ -4,7 +4,7 @@ To use GISMO you will need [MATLAB](http://uk.mathworks.com/products/matlab) (we
 
 ### 2.2 Downloading
 
-If you use the version-control system [git](https://git-scm.com/), you can clone the GISMO repository with:
+If you use the version-control system [git](https://git-scm.com/), (we highly recommend this) you can clone the GISMO repository with:
 
     git clone git@github.com:geoscience-community-codes/GISMO.git
 
