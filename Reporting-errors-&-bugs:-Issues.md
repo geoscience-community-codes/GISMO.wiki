@@ -1,0 +1,1 @@
+To learn how to use the GitHub Issues tracker see [this guide](https://guides.github.com/features/issues/)
