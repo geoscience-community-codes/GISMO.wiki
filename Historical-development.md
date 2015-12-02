@@ -1,4 +1,4 @@
-The GISMO Toolbox is a collection of MATLAB functions for seismic data that are built on a common foundation, originally developed at the University of Alaska Fairbanks Geophysical Institute (UAFGI). GISMO originally stood for Geophysical Institute Seismology Matlab Objects, but now stands for Geophysical Investigations in Seismology using MATLAB Objects. The core of the GISMO Toolbox is "The Waveform Suite" which consists of the MATLAB classes - @waveform, @datasource, @scnlobject, @filterobject, and @spectralobject. **These core contributions were largely authored by C. Reyes beginning in 2004 and further information about their historical development is posted [here](http://whereiscelso.blogspot.ch/2015/11/evolution-of-waveform-suite.html).**
+The GISMO Toolbox is a collection of MATLAB functions for seismic data that are built on a common foundation, originally developed at the University of Alaska Fairbanks Geophysical Institute (UAFGI). GISMO originally stood for Geophysical Institute Seismology Matlab Objects, but now stands for Geophysical Investigations in Seismology using MATLAB Objects. The core of the GISMO Toolbox is "The Waveform Suite" which consists of the MATLAB classes - @waveform, @datasource, @scnlobject, @filterobject, and @spectralobject. **These core contributions were largely authored by Celso Reyes beginning in 2004 and further information about their historical development is posted [here](http://whereiscelso.blogspot.ch/2015/11/evolution-of-waveform-suite.html).**
 
 Waveform objects quickly proved to be a strong base for the development of more specific tools such as the @correlation toolbox developed by Mike West beginning is 2006. By 2007, most all Matlab savvy seismologists in our UAFGI group were using these codes in their seismic analyses. For the first time, we found ourselves working in a common environment with a common tool set. This led to the development of a proper code repository and the concept of "contributed" codes.
 
@@ -10,7 +10,7 @@ _-- Mike West, 2007 (updated by Glenn Thompson, 2015)_
 
 
 
-In Fall 2015 the GISMO code repository was migrated from Google Code (which was being terminated by Google) to GitHub. We also began adding a wiki (including tutorials) and a website, as we as revamping and extending the GISMO toolbox, with new modern object-oriented classes. 
+In Fall 2015 the GISMO code repository was migrated from Google Code (which was being terminated by Google) to GitHub. With encouragement from Mathworks, this provided the impetus for us to work towards a major update of GISMO. We began adding a wiki (including tutorials) and a website, as well as revamping and extending the GISMO toolbox, with new modern object-oriented classes. 
 
-_-- Glenn Thompson, 2015_
+_-- Glenn Thompson & Celso Reyes, 2015_
 
