@@ -6,9 +6,11 @@ GISMO is an assemblage which bundles @waveform and @correlation and more recent 
 
 We believe strongly in the code, and in the shared development afforded by GISMO. We encourage wide use of the code and feedback is always welcomed. If you find yourself writing general codes that would be of interest to other users, we encourage you to read the page [[Contributing to GISMO]].
 
--- Mike West, 2007 (updated by Glenn Thompson, 2015)
+_-- Mike West, 2007 (updated by Glenn Thompson, 2015)_
+
+
 
 In Fall 2015 the GISMO code repository was migrated from Google Code (which was being terminated by Google) to GitHub. We also began adding a wiki (including tutorials) and a website, as we as revamping and extending the GISMO toolbox, with new modern object-oriented classes. 
 
--- Glenn Thompson, 2015
+_-- Glenn Thompson, 2015_
 
