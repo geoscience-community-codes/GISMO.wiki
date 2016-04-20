@@ -1,5 +1,4 @@
 ### 1. [[The Waveform Suite]] 
-(This is being phased out in favor of the SeismicTrace toolkit, see below...)
 
 Classes:
 * [[waveform|the-waveform-class]]
@@ -8,7 +7,8 @@ Classes:
 * [[correlation|The Correlation Class]]
 
 ### 2. SeismicTrace
-<b>A modern replacement for The Waveform Suite</b>
+This is under development and is currently only available under GISMO/classes/dev.
+The SeismicTrace toolkit is intended to become the successor to [[The Waveform Suite]]
 
 Classes:
 * [[Trace|the-Trace-class]]
@@ -31,6 +31,12 @@ Classes:
 Classes:
 * [rsam](https://geoscience-community-codes.github.io/GISMO/tutorials/rsam/cookbook.html)
 
+### 6. Helicorder plots (drum plots)
+Classes:
+* [drumplot](https://geoscience-community-codes.github.io/GISMO/tutorials/drumplot/cookbook.html)
+
+### 7. STA/LTA Detector
+* [Detection.sta_lta]
 
 <hr/>
 [[Guide on writing tutorial pages]]
