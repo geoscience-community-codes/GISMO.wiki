@@ -36,7 +36,7 @@ Classes:
 * [drumplot](https://geoscience-community-codes.github.io/GISMO/tutorials/drumplot/cookbook.html)
 
 ### 7. STA/LTA Detector
-* [Detection.sta_lta]
+* [sta_lta](https://geoscience-community-codes.github.io/GISMO/tutorials/detection/cookbook.html)
 
 <hr/>
 [[Guide on writing tutorial pages]]
