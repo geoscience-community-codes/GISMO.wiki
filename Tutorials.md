@@ -14,7 +14,8 @@ Classes:
 * [[Trace|the-Trace-class]]
 * [[TraceData|the-TraceData-class]]
 
-#### 2.1 [[Trace-for-waveform-users|]]
+Help:
+* [[Trace-for-waveform-users|]]
 
 ### 3. Seismic event catalogs
 Classes:
