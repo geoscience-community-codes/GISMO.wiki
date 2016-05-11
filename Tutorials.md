@@ -1,5 +1,7 @@
 ### 1. [[The Waveform Suite]] 
 
+The Waveform Suite is the toolbox around which GISMO originally grew, providing the waveform handling capabilities. Today, GISMO has absorbed The Waveform Suite - it is a superset of those tools.
+
 Classes:
 * [[waveform|the-waveform-class]]
 * [[datasource|the-datasource-class]]
