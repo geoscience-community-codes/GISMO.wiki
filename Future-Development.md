@@ -21,3 +21,23 @@ Celso's notes:
 * [[datasource-rethink]]
 * [[moving-from-scnlobject-to-channeltag]]
 
+
+### [[The SeismicTrace toolkit]]
+This is under development and is currently only available under GISMO/classes/dev.
+The SeismicTrace toolkit is intended to become the successor to [[The Waveform Suite]]
+
+Classes adopted so far:
+* [[ChannelTag|the-ChannelTag-class]]
+
+Classes still under development:
+* [[SeismicTrace|the-SeismicTrace-class]]
+* [[TraceData|the-TraceData-class]]
+* [[TraceSpectra|the-TraceSpectra-class]]
+* [[TraceFilter|the-TraceFilter-class]]
+* [[ChannelDetails|the-ChannelDetails-class]]
+* [[NewCorrelation|the-NewCorrelation-class]]
+Note: These names might change.
+
+Help:
+* [[Trace-for-waveform-users|]]
+
