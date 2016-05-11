@@ -41,3 +41,5 @@ Note: These names might change.
 Help:
 * [[Trace-for-waveform-users|]]
 
+**`Waveform` is being replaced by [[Trace]] which provides similar functionality, but has been rewritten to take advantage of MATLAB's newer features**
+
