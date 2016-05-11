@@ -11,9 +11,9 @@ GISMO's waveform handling capabilities rely on three primary MATLAB classes:
 
 In most applications, datasource and scnlobject are used to set up the importation of data as in this example:
 
->> ds = datasource(`Antelope','/iwrun/op/db/archive_2010_02_27');
->> scnl = scnlobject(`SPBG', `BHZ', `AV', `—');
->> w = waveform(ds, scnl, startTime, endTime);
+    >> ds = datasource(`Antelope','/iwrun/op/db/archive_2010_02_27');
+    >> scnl = scnlobject(`SPBG', `BHZ', `AV', `—');
+    >> w = waveform(ds, scnl, startTime, endTime);
 
 where startTime and endTime happen to be N × M matrices of trace start and end times. The result is an N × M waveform object, w. This particular example draws data from an Antelope database. This could be pointed to a different type of input data by just changing the first line. As will be the case for all scripting examples, the user-typed commands are shown after the MATLAB prompt “>>” while computer-generated output is represented in italics.
 
