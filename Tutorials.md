@@ -2,13 +2,16 @@
 
 The Waveform Suite is the toolbox around which GISMO originally grew, providing the waveform handling capabilities. Today, GISMO has absorbed The Waveform Suite - it is a superset of those tools.
 
-Classes:
+Core classes:
 * [[waveform|the-waveform-class]]
 * [[datasource|the-datasource-class]]
 * [[scnlobject|the-scnlobject-class]]
-* [[spectralobject|the-spectralobject-class]]
+
+Additional companion classes are included with the waveform suite to assist common tasks. The filterobject class provides a method of filtering waveform data with a Butterworth filter. Using this class, multiple waveforms can be filtered with minimal coding. The spectralobject class was designed to simplify the creation and display of spectrogram (or periodogram) data. 
+
 * [[filterobject|the-filterobject-class]]
-* [[correlation|The Correlation Class]]
+* [[spectralobject|the-spectralobject-class]]
+
 
 ### 2. Seismic event catalogs
 Classes:
@@ -32,15 +35,17 @@ Classes:
 ### 6. STA/LTA Detector
 * [sta_lta](https://geoscience-community-codes.github.io/GISMO/tutorials/detection/cookbook.html)
 
-### 7. Interfacing GISMO with other tools
-#### 7.1 ObsPy trace & Catalog objects
-#### 7.2 SAC 
-#### 7.3 Seisan catalogs & waveform databases
-#### 7.4 Earthworm / Winston waveservers
-#### 7.5 Antelope
-#### 7.6 CSS3.0 databases (without Antelope)
-#### 7.7 Excel
+### 7. Correlation analysis
+* [[correlation|The Correlation Class]]
 
+### 8. Interfacing GISMO with other tools
+#### 8.1 ObsPy trace & Catalog objects
+#### 8.2 SAC 
+#### 8.3 Seisan catalogs & waveform databases
+#### 8.4 Earthworm / Winston waveservers
+#### 8.5 Antelope
+#### 8.6 CSS3.0 databases (without Antelope)
+#### 8.7 Excel
 
 <hr/>
 [[Guide on writing tutorial pages]]
