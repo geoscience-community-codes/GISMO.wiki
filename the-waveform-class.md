@@ -1,7 +1,3 @@
-**`Waveform` is being replaced by [[Trace]] which provides similar functionality, but has been rewritten to take advantage of MATLAB's newer features**
-
-_Information on this page was ported from:_ http://kiska.giseis.alaska.edu/input/celso/matlabweb/waveform_suite/waveform.html
-
 Waveforms are the workhorse of the waveform suite. They contain information about the station, the data, the units, historical information, and any number of user-defined fields. Waveform takes care of the record keeping associated with the manipulation of its data.
 
 ***
@@ -225,3 +221,5 @@ These links are to an old Waveform Suite website, hosted at the University of Al
 * [Example using antelope](http://kiska.giseis.alaska.edu/input/celso/matlabweb/waveform_suite/wave_example1.html)
 
 **Note**, the download links are to an **OLD** version of the waveform suite.
+
+_Information on this page was ported from:_ http://kiska.giseis.alaska.edu/input/celso/matlabweb/waveform_suite/waveform.html
