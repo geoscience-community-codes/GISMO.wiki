@@ -1,14 +1,8 @@
-**This tutorial will remain as a reference for scnlobjects, but it is recommended that you make use of [[channeltag]] instead.**
-
-#The SCNLobject class
-
-Scnlobjects label the "where" associated with data and provide querying functions based on this.
+The scnlobject class was created to simplify handling station, channel, network, and location information. Though not required in all situations, the four-parameter SEED naming convention is now nearly ubiquitous in earthquake seismology. Each scnlobject represents a single sta_chan_net_loc combination (Ahern et al. 2009). Encapsulating these descriptors into a dedicated object improves the management of large numbers of traces by facilitating single-command subsets, concatenations, and queries against waveform objects. Commonly accessed scnlobjects can be stored for automatic retrieval, so that they are not required to be created manually each time. Scnlobjects understand “*” wildcards, further improving the ability to sift through large numbers of traces for desired information.
 
 The scnlobject class is the most basic waveform suite class. The scnlobject class was added to the waveform suite in spring 2009 to handle the labeling of data. It contains the station, channel, network, and location names associated with the time-series data. Scnlobjects play a critical role in being able to query for the data recorded at various locations.
 
 When scnlobject was created, we dealt with data from a single network, and rarely used location codes.  Therefore, the emphasis was on _stations_ and _channels_.  However, as data from many networks are becoming easier to combine, (for example, by accessing data from [IRIS](http://service.iris.edu/)), it has become apparent that all four descriptor fields need to be used in order to accurately describe your channel.  The replacement for scnlobject, [[channeltag]] takes this change to heart, and treats them hierarchically.
-
-
 
 There are three main advantages to using scnlobjects:
 
@@ -16,7 +10,7 @@ There are three main advantages to using scnlobjects:
 * commonly accessed station-channel-network-locations can be stored for automatic retrieval
 * scnlobjects are easily compared
 
-##Creating a scnlobject
+## Creating a scnlobject
 
 An array of one or more scnlobjects will be returned by a scnlobject, depending upon the input values. Each scnlobject represents a single station-channel-network-location combination. Providing a cell array of possible stations with a single channel will create one scnlobject for each station, all of which will have the same channel. Likewise, providing a single station, along with multiple channels will generate a series of scnlobjects for that station, each with that channel. Finally, providing cell arrays of equal lengths for the stations and channels will generate an array of scnlobjects where each station is paired with the corresponding channel.
 
