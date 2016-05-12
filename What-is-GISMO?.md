@@ -6,7 +6,7 @@ GISMO provides parsers for common seismic waveform (e.g. SAC, Seisan, Antelope/D
 
 GISMO is a superset of "[[The Waveform Suite]]" developed by Celso Reyes and also includes Mike West's [[correlation class]].
 
-## Background
+## Motivation
 
 The ease of programming in MATLAB makes it particularly vulnerable to impromptu or disposable coding with the consequence being that many of the resulting scripts are transient affairs that serve an immediate need. Many scripts are then discarded, while others enjoy a more celebrated existence; bolstered by quick success, users (including the authors) often decide to build out these routines into standalone packages, only to realize that the vast majority of this effort is consumed by bookkeeping, exception handling, documentation, and error checking. Though thankless, these tasks make the difference between robust reusable codes and thesis appendices.
 
