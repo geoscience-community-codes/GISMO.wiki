@@ -6,6 +6,8 @@ On the other hand, it would make little sense to migrate ObsPy functionality to 
 
 <hr> 
 
+*April 14th, 2016*
+
 Hi GISMO users, 
 
 Here is a simple workflow to use ObsPy to read stream objects and convert them to GISMO waveform objects. 
