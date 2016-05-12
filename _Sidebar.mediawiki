@@ -2,7 +2,7 @@
 # [[Who uses it?]]
 # [[Historical Development]]
 # [[Getting started]]
-# [[Tutorials]]
+# <b>* [[Tutorials]] *</b>
 # [[Future Development]]
 # [[The GISMO Users Group]]
 # [[Contributing to GISMO]]
