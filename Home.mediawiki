@@ -1,7 +1,7 @@
 Note: this project is not live yet. And the wiki is sparse, subject to change, and probably contains broken links.
 But you are welcome to use it. Please report any problems you find. Suggestions also welcome: Email gthompson (at) usf (dot) edu
 
-***
+<hr>
 
 Welcome to the GISMO Wiki!
 
