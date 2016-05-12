@@ -5,6 +5,6 @@
 # <b>* [[Tutorials]] *</b>
 # [[Future Development]]
 # [[The GISMO Users Group]]
-# [[Contributing to GISMO]]
 # [[Reporting errors, bugs, issues]]
+# [[Contributing to GISMO]]
 # [[Links]]
