@@ -1,3 +1,15 @@
+There are two ways you can contribute to GISMO:
+
+1. If you have a useful seismic code (whether or not it currently uses GISMO), you are welcome to email it to us. We will be happy to work with you to rebuild it using GISMO best practices.
+
+2. If you wish to contribute to GISMO directly, you can join the GISMO development team. This essentially means you need a GitHub account, we add you to the GitHub project, and then you can git commit and push your modifications / additions directly.
+
+In addition to these, please cite https://github.com/geoscience-community-codes/GISMO whenever you publish a paper using GISMO.
+
+If you have questions about GISMO functionality, or if you find bugs, please join the GISMO Users mailing list and post your question / issue there. We will still get the email, but others may be able to help you first (we have day jobs too).
+
+***
+
 Contents
 * Overview
 * Which contributed archive should I add to?
@@ -10,7 +22,7 @@ Contents
 
 The directory structure of GISMO is:
 
-    classes/                 - a set of core classes
+    core/                    - a set of core classes & packages
     contributed/             - contributed codes that depend only on the core classes & MATLAB toolboxes
     contributed_antelope/    - contributed codes that also require Antelope
     contributed_uaf/         - contributed codes that are likely only of use at the University of Alaska Fairbanks
@@ -91,17 +103,6 @@ Follow the MATLAB style guide, the following naming conventions are encouraged:
 * **Packages**: use lowercase, e.g. "+debug", "+unittest", "+magnitude"
 
 * **Function M-files**: use lowercase, not CamelCase. Where names are long, use "-", e.g. db_get_origins.m.
-
-***
-
-GISMO is currently developed by:
-
-* Celso Reyes, Zurich, Switzerland (celsoborealis at gmail.com)
-* Glenn Thompson, Tampa, USA. (thompsong at mail dot usf dot edu)
-
-If you have questions about GISMO functionality, or if you find bugs, please join the [GISMO Users mailing list] (https://groups.google.com/forum/?hl=en#!forum/gismotools) and post your question / issue there. We will still get the email, but others may be able to help you first (we have day jobs too). 
-
-If you are interested in contributing to GISMO or becoming part of the development team (this would be great!) please email us directly. Thanks!
 
 
 
