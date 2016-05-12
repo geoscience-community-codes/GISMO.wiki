@@ -4,3 +4,18 @@ There are a few reasons. First, there are a lot of seismologists using MATLAB fo
 
 On the other hand, it would make little sense to migrate ObsPy functionality to GISMO. A better approach is to develop workflows that incorporate ObsPy and GISMO, incorporating the strengths of each.
 
+<hr> 
+
+Hi GISMO users, 
+
+Here is a simple workflow to use ObsPy to read stream objects and convert them to GISMO waveform objects. 
+
+You call the MATLAB function obspy_stream2waveform with 3 arguments - your path to your python binary, your path where you save the attached python script, and your path to your data (this has to be something obspy.read() can read).
+
+    >> [w,scnl] = obspy_stream2waveform( '/Users/glennthompson/anaconda/bin/python', '/Users/glennthompson/obspy_stream2matfile.py', 'https://examples.obspy.org/BW.BGLD..EH.D.2010.037')
+
+    >> plot(w)
+
+I only spent about an hour on this, so would be great to hear if someone has a better solution, e.g. a direct way to call ObsPy commands from within MATLAB other than going to the system command like I did. I've also only tried it on a few examples, so I'm interested to hear about issues.
+
+Not in GISMO yet, but building some rudimentary GISMO-ObsPy translation is on the agenda.
