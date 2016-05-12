@@ -4,4 +4,4 @@ Further information:
 
 * Research done with GISMO - a partial list of [[Citations]].
 
-* [[Google Analytics]]
+* [[GISMO Analytics]]
