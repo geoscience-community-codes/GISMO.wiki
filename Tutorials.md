@@ -39,7 +39,7 @@ Classes:
 * [[correlation|The Correlation Class]]
 
 ### 8. Interfacing GISMO with other tools
-#### 8.1 ObsPy
+#### 8.1 [[ObsPy]]
 #### 8.2 SAC 
 #### 8.3 Seisan
 #### 8.4 Earthworm and Winston waveservers
