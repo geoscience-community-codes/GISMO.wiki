@@ -6,5 +6,5 @@
 # [[Future Development]]
 # [[The GISMO Users Group]]
 # [[Contributing to GISMO]]
-# [[Reporting errors & bugs: Issues]]
+# [[Reporting errors, bugs, issues]]
 # [[Links]]
