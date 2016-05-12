@@ -6,7 +6,7 @@ There are two ways you can contribute to GISMO:
 
 In addition to these, please cite https://github.com/geoscience-community-codes/GISMO whenever you publish a paper using GISMO.
 
-If you have questions about GISMO functionality, or if you find bugs, please join [[The-GISMO-Users-Group]] and post your question / issue there. We will still get the email, but others may be able to help you first (we have day jobs too).
+If you have questions about GISMO functionality, or if you find bugs, please join [[The GISMO Users Group]] and post your question / issue there. We will still get the email, but others may be able to help you first (we have day jobs too).
 
 ***
 
