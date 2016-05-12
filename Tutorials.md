@@ -39,10 +39,10 @@ Classes:
 * [[correlation|The Correlation Class]]
 
 ### 8. Interfacing GISMO with other tools
-#### 8.1 ObsPy trace & Catalog objects
+#### 8.1 ObsPy
 #### 8.2 SAC 
-#### 8.3 Seisan catalogs & waveform databases
-#### 8.4 Earthworm / Winston waveservers
+#### 8.3 Seisan
+#### 8.4 Earthworm and Winston waveservers
 #### 8.5 Antelope
 #### 8.6 CSS3.0 databases (without Antelope)
 #### 8.7 Excel
