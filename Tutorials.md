@@ -30,10 +30,10 @@ Classes:
 
 ### 5. Helicorder plots (drum plots)
 Classes:
-* [drumplot](https://geoscience-community-codes.github.io/GISMO/tutorials/drumplot/cookbook.html)
+* [drumplot](https://geoscience-community-codes.github.io/GISMO/tutorials/drumplot/drumplot_cookbook.html)
 
 ### 6. STA/LTA Detector
-* [sta_lta](https://geoscience-community-codes.github.io/GISMO/tutorials/drumplot/cookbook.html)
+* [sta_lta](https://geoscience-community-codes.github.io/GISMO/tutorials/drumplot/drumplot_cookbook.html)
 
 ### 7. Correlation analysis
 * [[correlation|The Correlation Class]]
