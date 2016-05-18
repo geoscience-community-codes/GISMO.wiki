@@ -33,7 +33,7 @@ Classes:
 * [drumplot](https://geoscience-community-codes.github.io/GISMO/tutorials/drumplot/cookbook.html)
 
 ### 6. STA/LTA Detector
-* [sta_lta](https://geoscience-community-codes.github.io/GISMO/tutorials/detection/cookbook.html)
+* [sta_lta](https://geoscience-community-codes.github.io/GISMO/tutorials/drumplot/cookbook.html)
 
 ### 7. Correlation analysis
 * [[correlation|The Correlation Class]]
