@@ -7,5 +7,5 @@
 # [[The GISMO Users Group]]
 # [[Reporting errors, bugs, issues]]
 # [[Contributing to GISMO]]
-# [[Links]]
 # [[News]]
+# [[Links]]
