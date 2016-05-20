@@ -3,11 +3,11 @@
 # [[Historical Development]]
 # [[Getting started]]
 # <b>* [[Tutorials]] *</b>
-# [[Future Development]]
 # [[The GISMO Users Group]]
 # [[Reporting errors, bugs, issues]]
 # [[Contributing to GISMO]]
 # [[News]]
+# [[Future Development]]
 # [[Links]]
 
 <hr>
