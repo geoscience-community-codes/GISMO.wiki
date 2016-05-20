@@ -1,4 +1,20 @@
-.downsample_and_deconvolve.m
+In this example, requested by Celso Alvizuri, we:
+1. Load data from the Alaska Earthquake Center (University of Alaska Fairbanks) waveform database
+2. Clean the data to remove spikes, gaps and trend
+3. Downsample to a common sampling frequency
+4. Deconvolve the instrument response (pads the data, applies Tukey window, filters, FFT, deconvolve, IFFT, unpad)
+5. Plots resulting waveforms
+6. Save waveforms to SAC format
+
+After this the files can be loaded, plotted and headers listed with sac:
+> sac
+SAC> r COLA.BHZ.sac
+SAC> pl
+SAC> lh
+
+- Glenn Thompson, 2016/05/19
+
+
 [source,matlab]
 ----
 
@@ -14,6 +30,7 @@ nslc(2) = scnlobject('RSO','EHZ'); % Has sampling rate of 100 Hz
 w=waveform(ds, nslc, startTime, endTime);
 
 %% Clean data
+w = medfilt1(w,3); % remove any spikes of sample length 1
 w = fillgaps(w, 'interp');
 w = detrend(w);
 
