@@ -9,3 +9,7 @@
 # [[Contributing to GISMO]]
 # [[News]]
 # [[Links]]
+
+<hr>
+
+[[Miscellaneous]]
