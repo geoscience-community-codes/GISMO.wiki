@@ -6,7 +6,8 @@ Active:
 * <a href="http://www.mathworks.com/matlabcentral/fileexchange/52707-geoscience-community-codes-gismo">GISMO on MathWorks File Exchange</a>
 
 Applications:
-* IceWeb is an application bundled with GISMO that has been used as a rapid volcano-seismic analysis tool since 1998. The main tool is the <a href="http://www.aeic.alaska.edu/spectrograms/mosaicMaker.php">Spectrogram browser</a>.
+
+* IceWeb is an application bundled with GISMO that has been used as a rapid volcano-seismic analysis tool since 1998. The main tool is the <a href="http://www.aeic.alaska.edu/spectrograms/mosaicMaker.php?starthour=13&endhour=1&subnet=Spurr&plotsPerRow=6&submit=Go">Spectrogram browser</a>.
 
 Obsolete:
 
