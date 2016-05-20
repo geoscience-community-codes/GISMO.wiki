@@ -1,15 +1,25 @@
 In this example, requested by Celso Alvizuri, we:
-1. Load data from the Alaska Earthquake Center (University of Alaska Fairbanks) waveform database
-2. Clean the data to remove spikes, gaps and trend
-3. Downsample to a common sampling frequency
-4. Deconvolve the instrument response (pads the data, applies Tukey window, filters, FFT, deconvolve, IFFT, unpad)
-5. Plots resulting waveforms
-6. Save waveforms to SAC format
+
+. Load data from the Alaska Earthquake Center (University of Alaska Fairbanks) waveform database
+
+. Clean the data to remove spikes, gaps and trend
+
+. Downsample to a common sampling frequency
+
+. Deconvolve the instrument response (pads the data, applies Tukey window, filters, FFT, deconvolve, IFFT, unpad)
+
+. Plots resulting waveforms
+
+. Save waveforms to SAC format
 
 After this the files can be loaded, plotted and headers listed with sac:
+
 > sac
+
 SAC> r COLA.BHZ.sac
+
 SAC> pl
+
 SAC> lh
 
 - Glenn Thompson, 2016/05/19
