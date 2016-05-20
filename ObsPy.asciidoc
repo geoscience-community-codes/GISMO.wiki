@@ -25,53 +25,54 @@ Not in GISMO yet, but building some rudimentary GISMO-ObsPy translation is on th
 
 ***
 
-[stream2matfile.py]
+.stream2matfile.py
+[source,python]
 
-`def stream2matfile(st):`
-    `'''`
-	`stream2matfile `
-		`Convert an ObsPy Stream object into a set of MATLAB *.mat files (one per trace)`
+def stream2matfile(st):
+    '''
+	stream2matfile 
+		Convert an ObsPy Stream object into a set of MATLAB *.mat files (one per trace)
 
-	`Example:`
-	     `import obspy`
-	     `st = obspy.read("https://examples.obspy.org/BW.BGLD..EH.D.2010.037")`
-             `import sys`
-             `sys.path.append('/Users/glennthompson/src/GISMO/contributed/+obspy')`
-             `import stream2matfile`
-             `stream2matfile.stream2matfile(st)`
-    `'''`
+	Example:
+	     import obspy
+	     st = obspy.read("https://examples.obspy.org/BW.BGLD..EH.D.2010.037")
+             import sys
+             sys.path.append('/Users/glennthompson/src/GISMO/contributed/+obspy')
+             import stream2matfile
+             stream2matfile.stream2matfile(st)
+    '''
 
-    `from scipy.io import savemat`
-    `for i, tr in enumerate(st):`
-        `mdict = {k: str(v) for k, v in tr.stats.iteritems()}`
-        `mdict['data'] = tr.data`
-        `savemat("obspy.stream.%s.%s.%s.%s.mat" % (tr.stats.network, tr.stats.station, tr.stats.location, tr.stats.channel), mdict)`
+    from scipy.io import savemat
+    for i, tr in enumerate(st):
+        mdict = {k: str(v) for k, v in tr.stats.iteritems()}
+        mdict['data'] = tr.data
+        savemat("obspy.stream.%s.%s.%s.%s.mat" % (tr.stats.network, tr.stats.station, tr.stats.location, tr.stats.channel), mdict)
 
-`# These lines allow the file to be called as a script with a command line argument`
-`if __name__ == "__main__":`
+# These lines allow the file to be called as a script with a command line argument
+if __name__ == "__main__":
 
-    `import obspy, sys, os`
-    `if len(sys.argv) > 0:`
-        `if os.path.exists(sys.argv[1]):`
-            `st = obspy.read(sys.argv[1])`
-    `else:`
-        `st = obspy.read("https://examples.obspy.org/BW.BGLD..EH.D.2010.037")`
+    import obspy, sys, os
+    if len(sys.argv) > 0:
+        if os.path.exists(sys.argv[1]):
+            st = obspy.read(sys.argv[1])
+    else:
+        st = obspy.read("https://examples.obspy.org/BW.BGLD..EH.D.2010.037")
 
-    `# This is where the function is called`
-    `stream2matfile(st)`
+    # This is where the function is called
+    stream2matfile(st)
 
 ***
+.stream_matfile2waveform.m
+[source,matlab]
 
-[stream_matfile2waveform.m]
-
-`function [w,scnl]=stream_matfile2waveform(matfilepath)`
-`%OBSPY.STREAM2WAVEFORM Use ObsPy to read a stream object and then convert`
-`% into a waveform object. Also return a scnlobject.`
-`% Example:`
-`%  [w,scnl]=obspy.stream_matfile2waveform(matfilepath)`
-    `tr=load(matfilepath)`
-    `scnl=scnlobject(tr.station, tr.channel, tr.network, tr.location);`
-    `%snum=(tr.starttime.timestamp/86400)+datenum(1970,1,1);`
-    `snum=datenum('2007-08-28T00:00:00','yyyy-mm-ddTHH:MM:SS');`
-    `w=waveform(scnl, tr.sampling_rate, snum, tr.data);`
-`end`
+function [w,scnl]=stream_matfile2waveform(matfilepath)
+%OBSPY.STREAM2WAVEFORM Use ObsPy to read a stream object and then convert
+% into a waveform object. Also return a scnlobject.
+% Example:
+%  [w,scnl]=obspy.stream_matfile2waveform(matfilepath)
+    tr=load(matfilepath)
+    scnl=scnlobject(tr.station, tr.channel, tr.network, tr.location);
+    %snum=(tr.starttime.timestamp/86400)+datenum(1970,1,1);
+    snum=datenum('2007-08-28T00:00:00','yyyy-mm-ddTHH:MM:SS');
+    w=waveform(scnl, tr.sampling_rate, snum, tr.data);
+end
