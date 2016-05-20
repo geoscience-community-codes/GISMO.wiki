@@ -25,7 +25,7 @@ Classes:
 * [response](https://geoscience-community-codes.github.io/GISMO/tutorials/response/cookbook.html)
 
 Example:
-* [Downsample and deconvolve instrument response]
+* [[Downsample and deconvolve instrument response]]
 
 ### 4. RSAM data
 Classes:
