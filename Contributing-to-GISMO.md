@@ -102,7 +102,7 @@ Follow the MATLAB style guide, the following naming conventions are encouraged:
 
 * **Packages**: use lowercase, e.g. "+debug", "+unittest", "+magnitude"
 
-* **Function M-files**: use lowercase, not CamelCase. Where names are long, use "-", e.g. db_get_origins.m.
+* **Function M-files**: use lowercase, not CamelCase. Where names are long, use "_", e.g. db_get_origins.m.
 
 
 
