@@ -8,7 +8,7 @@ In this example, requested by Celso Alvizuri, we:
 
 . Deconvolve the instrument response (pads the data, applies Tukey window, filters, FFT, deconvolve, IFFT, unpad)
 
-. Plots resulting waveforms
+. Plot resulting waveforms
 
 . Save waveforms to SAC format
 
