@@ -12,17 +12,7 @@ In this example, requested by Celso Alvizuri, we:
 
 . Save waveforms to SAC format
 
-After this the files can be loaded, plotted and headers listed with sac:
 
-    > sac
-
-    SAC> r COLA.BHZ.sac
-
-    SAC> pl
-
-    SAC> lh
-
-- Glenn Thompson, 2016/05/19
 
 
 [source,matlab]
@@ -68,3 +58,15 @@ for c=1:numel(w)
     savesac(w(c),'.',fname);
 end
 ----
+
+After this the files can be loaded, plotted and headers listed with sac:
+
+    > sac
+
+    SAC> r COLA.BHZ.sac
+
+    SAC> pl
+
+    SAC> lh
+
+- Glenn Thompson, 2016/05/19
