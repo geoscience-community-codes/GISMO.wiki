@@ -24,6 +24,9 @@ Classes:
 * [sacpz](https://geoscience-community-codes.github.io/GISMO/tutorials/sacpz/cookbook.html)
 * [response](https://geoscience-community-codes.github.io/GISMO/tutorials/response/cookbook.html)
 
+Example:
+* [Downsample and deconvolve instrument response]
+
 ### 4. RSAM data
 Classes:
 * [rsam](https://geoscience-community-codes.github.io/GISMO/tutorials/rsam/cookbook.html)
