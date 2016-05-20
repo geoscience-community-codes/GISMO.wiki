@@ -18,7 +18,6 @@ Note: These names might change.
 ### Motivation
 **`Waveform` is being replaced by [[Trace]] which provides similar functionality, but has been rewritten to take advantage of MATLAB's newer features**
 
-## Updating Waveform to Trace
 When the core waveform suite was created, MATLAB had just started to change the way it handled object-oriented programming.  Now, the core suite has been reworked to take advantage of the new features in MATLAB which can make programming even easier. The core component classes: `waveform`, `scnlobject`, `datasource` all remain and now have updated functionality.  However, they are being replaced with new classes as we move forward. These new class names allow me to improve core functionality that might break backwards compatibility, without compromising the functionality of the entire GISMO (Geophysical Institute Matlab Objects) suite.
 
 ### spoiler alert:
