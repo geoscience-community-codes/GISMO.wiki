@@ -69,4 +69,4 @@ After this the files can be loaded, plotted and headers listed with sac:
 
     SAC> lh
 
-- Glenn Thompson, 2016/05/19
+(Glenn Thompson, 2016/05/19)
