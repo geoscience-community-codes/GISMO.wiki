@@ -1,3 +1,7 @@
+.downsample_and_deconvolve.m
+[source,matlab]
+----
+
 %% Specify Master stations db
 dbMaster = '/aerun/sum/db/dbmaster/master_stations';
 
@@ -36,3 +40,4 @@ for c=1:numel(w)
     fname=sprintf('%s.%s.sac',sta,chan);
     savesac(w(c),'.',fname);
 end
+----
