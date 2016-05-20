@@ -14,13 +14,13 @@ In this example, requested by Celso Alvizuri, we:
 
 After this the files can be loaded, plotted and headers listed with sac:
 
-> sac
+    > sac
 
-SAC> r COLA.BHZ.sac
+    SAC> r COLA.BHZ.sac
 
-SAC> pl
+    SAC> pl
 
-SAC> lh
+    SAC> lh
 
 - Glenn Thompson, 2016/05/19
 
