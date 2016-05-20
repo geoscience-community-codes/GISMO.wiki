@@ -20,7 +20,7 @@ Note: These names might change.
 
 When the core waveform suite was created, MATLAB had just started to change the way it handled object-oriented programming.  Now, the core suite has been reworked to take advantage of the new features in MATLAB which can make programming even easier. The core component classes: `waveform`, `scnlobject`, `datasource` all remain and now have updated functionality.  However, they are being replaced with new classes as we move forward. These new class names allow me to improve core functionality that might break backwards compatibility, without compromising the functionality of the entire GISMO (Geophysical Institute Matlab Objects) suite.
 
-### spoiler alert:
+#### * spoiler alert *
 
 Using the newer classes can make your code easier to read, and require fewer lines of code.
 
