@@ -1,9 +1,9 @@
-[Code](https://github.com/giseislab/gismotools) 
+[Code](https://github.com/geoscience-community-codes/GISMO) 
 |
-[Wiki](https://github.com/giseislab/gismotools/wiki) 
+[Wiki](https://github.com/geoscience-community-codes/GISMO/wiki) 
 |
-[Tutorials](https://github.com/giseislab/gismotools/wiki/Tutorials) 
+[Tutorials](https://github.com/geoscience-community-codes/GISMO/wiki/Tutorials) 
 |
-[Website](http://giseislab.github.io/gismotools/) 
+[Website](http://geoscience-community-codes.github.io/GISMO/) 
 |
 [Mailing list](https://groups.google.com/forum/?hl=en#!forum/gismotools) 
