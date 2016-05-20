@@ -14,6 +14,7 @@ Suggestions so far:
 <li> Locate the source of a seismic signal based on arrival times
 <li> Locate the source of a seismic signal based on signal amplitudes
 <li> Interface GISMO & ObsPy to allow transfer of waveform & Catalog objects between them
+<li> Replace [[The-Waveform-Suite]] with [[The-SeismicTrace-Toolkit]] which uses new MATLAB OOP model
 </ul>
 
 
