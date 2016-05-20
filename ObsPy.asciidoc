@@ -28,6 +28,8 @@ Not in GISMO yet, but building some rudimentary GISMO-ObsPy translation is on th
 .stream2matfile.py
 [source,python]
 
+----
+
 def stream2matfile(st):
     '''
 	stream2matfile 
@@ -61,9 +63,14 @@ if __name__ == "__main__":
     # This is where the function is called
     stream2matfile(st)
 
-***
+----
+
+*** 
+
 .stream_matfile2waveform.m
 [source,matlab]
+
+----
 
 function [w,scnl]=stream_matfile2waveform(matfilepath)
 %OBSPY.STREAM2WAVEFORM Use ObsPy to read a stream object and then convert
