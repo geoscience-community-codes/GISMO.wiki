@@ -51,4 +51,4 @@ should return:
 
 ### 2.4 Stay informed
 
-If you are using GISMO we strongly recommend you join [[The-GISMO-Users-Group]] for advice and updates. Any questions relating to GISMO can be posted there. 
+If you are using GISMO we strongly recommend you join [[The GISMO Users Group]] for advice and updates. Any questions relating to GISMO can be posted there. 
