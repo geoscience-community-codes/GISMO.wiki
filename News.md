@@ -1,0 +1,1 @@
+[GISMO featured on MathWorks File Exchange "Pick of the week"](http://blogs.mathworks.com/pick/2015/11/20/gismo-toolbox-seismic-data-analysis-in-matlab/)
