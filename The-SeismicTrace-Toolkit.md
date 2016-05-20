@@ -12,20 +12,10 @@ Classes still under development:
 * [[TraceFilter|the-TraceFilter-class]]
 * [[ChannelDetails|the-ChannelDetails-class]]
 * [[NewCorrelation|the-NewCorrelation-class]]
+
 Note: These names might change.
 
-
-Associated notes:
-* Re-engineering the Waveform Suite - a [[roadmap]]
-* [[datasource-rethink]]
-* [[moving-from-scnlobject-to-channeltag]]
-* [[Trace-for-waveform-users|]]
-* [[channeltag for scnlobject users]]
- 
-
-For an overview of the way that classes in MATLAB have changed, see: [[MATLAB classes: old vs new]]
-
-
+### Motivation
 **`Waveform` is being replaced by [[Trace]] which provides similar functionality, but has been rewritten to take advantage of MATLAB's newer features**
 
 ## Updating Waveform to Trace
@@ -59,4 +49,15 @@ idx = meetsCriteria(T);
 T.data(idx) = calculate(T.data(idx));  %data is still controlled *BEHIND THE SCENES* by a "set"
 ```
 Note: The entire data timeseries never needed to be copied.
+
+
+### Related notes:
+* Re-engineering the Waveform Suite - a [[roadmap]]
+* [[datasource-rethink]]
+* [[moving-from-scnlobject-to-channeltag]]
+* [[Trace-for-waveform-users|]]
+* [[channeltag for scnlobject users]]
+
+For an overview of the way that classes in MATLAB have changed, see: [[MATLAB classes: old vs new]]
+
 
