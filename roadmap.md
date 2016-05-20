@@ -1,7 +1,3 @@
-(in progress)
-
-# Idea dump for changes
-
 ## General attack - Waveform Suite classes (branch wfs_rewire)
 1. Create new ChannelTag class (done!)
 2. Rewire scnlobject to take advantage of the ChannelTag class in the background (doneish)
