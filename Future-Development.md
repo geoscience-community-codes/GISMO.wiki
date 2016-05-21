@@ -2,6 +2,13 @@ Please send suggestions to the GISMO Users Group or directly to gthompson (at) u
 
 Suggestions so far:
 <ul>
+<li> Add complete examples for IRIS DMC, Antelope, Earthworm and Seisan databases.
+<li> Add a spectrogram version of drumplot.
+<li> Enable ginput (mouse-click) creation of Catalog events in waveform/plot, waveform/plot_panels and drumplot
+<li> Add Catalog loader to read in Steve Holtkamp's catalog format
+<li> Include a Catalog.addwaveforms() method.
+<li> Incorporate MATLAB/GMT API to make better Catalog maps.
+<li> Enable keyword and map-based subsetting of Catalog objects.
 <li> Read MiniSeed format into waveform
 <li> Read Seisan collect summary files (indivdual S-files already supported)
 <li> Create RSAM cookbook
