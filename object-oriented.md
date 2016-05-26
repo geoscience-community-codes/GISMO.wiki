@@ -40,6 +40,7 @@ means "let variable w (an object) be of data type (class) waveform".
 ### Methods
 
 Integers and floating point numbers have certain allowed operations, e.g:
+
     a = 5;
     b = 1.5;
     c = a + b
@@ -48,9 +49,10 @@ Integers and floating point numbers have certain allowed operations, e.g:
     f = a / b
 
 Similarly, you can give user-defined data types (classes) certain allowed operations, e.g.
-w = waveform(...)
-detrend(w) - detrend a waveform object
-plot(w)    - plot a waveform object
+
+    w = waveform(...)
+    detrend(w) - detrend a waveform object
+    plot(w)    - plot a waveform object
 
 These allowed operations are called **methods** in object-oriented terminology.
 
