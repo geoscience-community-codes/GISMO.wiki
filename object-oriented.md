@@ -26,8 +26,11 @@ Compound data types (MATLAB):
 * networks (where stations are, deployment dates, instrument responses, etc.)
 
 In a programming language when you say:
+
     a = 5;
+
 that's like saying
+
     a = Integer(5)
 
 Integer would be a class. a is the object - a variable of class (or data type) Integer.
