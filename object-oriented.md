@@ -14,9 +14,9 @@ Compound data types (MATLAB):
 * numeric arrays, e.g.  a = [1 2 3 4 5], s = [0.1 0.2 0.3]
 * cell arrays, e.g. names = {'armando'; 'wilfried'; 'virginia'}
 * structures, e.g.
-`* s = struct()`
-`* s.a = [1 2 3 4 5]`
-`* s.names = {'armando'; 'wilfried'; 'virginia'}`
+     * s = struct()
+     * s.a = [1 2 3 4 5]
+     * s.names = {'armando'; 'wilfried'; 'virginia'}
 
 ### Classes
 
