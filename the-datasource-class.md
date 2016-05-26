@@ -1,3 +1,5 @@
+**The most up to date documentation about datasource is at [https://seiscode.iris.washington.edu/projects/thewaveformsuitezetatest/wiki/Datasource_examples/](https://seiscode.iris.washington.edu/projects/thewaveformsuitezetatest/wiki/Datasource_examples/)**
+
 Datasource objects are the gateway between objects (such as waveform) and their databases or stored files.
 
 The datasource class was added to the waveform suite in spring 2009, and has since proven a valuable way to insulate the waveform class from the (often changing) data streams. This class has provided the flexability to allow anyone to easily extend the waveform class to understand and import any number of file or database formats.
