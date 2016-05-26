@@ -36,6 +36,7 @@ that's like saying
 Integer would be a class. a is the object - a variable of class (or data type) Integer.
 
 With GISMO a statement like:
+
     w = waveform()
 
 means "let variable w (an object) be of data type (class) waveform".
