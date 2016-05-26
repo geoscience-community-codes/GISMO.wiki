@@ -1,4 +1,4 @@
-GISMO is an object-oriented toolbox for Seismology. What does that mean?
+GISMO is an _object-oriented_ toolbox for Seismology. What does that mean?
 
 ### Built-in data types
 
