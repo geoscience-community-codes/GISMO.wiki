@@ -4,4 +4,4 @@
 
 Welcome to the GISMO Wiki!
 
-Select pages from the sidebar menu to the right ----------------->
+<b>Select pages from the sidebar menu to the right -----------------></b>
