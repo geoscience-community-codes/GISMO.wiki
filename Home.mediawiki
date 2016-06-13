@@ -1,4 +1,4 @@
-<i>We are in the process of documenting the GISMO Project via this wiki. The wiki is sparse but improving. If you are looking for some documentation about a particular GISMO feature and cannot find it, or have other suggestions, please email thompsong (at) usf (dot) edu</i>
+<i>We are in the process of documenting the GISMO Project via this wiki. The wiki is sparse but improving. Particularly useful might be the [Getting Started] guide and the [Tutorials]. If you are looking for some documentation about a particular GISMO feature and cannot find it, or have other suggestions, please email thompsong (at) usf (dot) edu</i>
 
 <hr>
 
