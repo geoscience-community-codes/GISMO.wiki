@@ -4,9 +4,9 @@ To use GISMO you will need [MATLAB](http://uk.mathworks.com/products/matlab) (we
 
 ### 2.2 Downloading
 
-There are two ways to download GISMO:
-1. Download a zip file from MATLAB File Exchange
-2. Clone the git repository from this GitHub site
+There are two ways to download GISMO:<br/>
+1. Download a zip file from MATLAB File Exchange<br/>
+2. Clone the git repository from this GitHub site<br/>
 
 The first is easier, but means you have to download the whole GISMO package each time you want the latest update. The second means makes the update procedure trivial, and is the best choice if you may eventually want to contribute to GISMO (please do!).
 
