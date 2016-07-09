@@ -8,7 +8,7 @@ If you have the version-control system [git](https://git-scm.com/) installed on 
 
     git clone https://github.com/geoscience-community-codes/GISMO.git
 
-Otherwise, you can download GISMO as a <!-- [zip file](https://github.com/geoscience-community-codes/GISMO/zipball/master) or a [tar ball](https://github.com/geoscience-community-codes/GISMO/tarball/master) and extract it. Or you can grab the latest--> zip file from [MATLAB File Exchange] (http://www.mathworks.com/matlabcentral/fileexchange/52707-geoscience-community-codes-gismo).
+Otherwise, you can download GISMO as a zip file from [MATLAB File Exchange] (http://www.mathworks.com/matlabcentral/fileexchange/52707-geoscience-community-codes-gismo).
 
 Either way, you should end up have a local directory 'GISMO'.
 
@@ -56,3 +56,7 @@ should return:
 ### 2.4 Stay informed
 
 If you are using GISMO we strongly recommend you join [[The GISMO Users Group]] for advice and updates. Any questions relating to GISMO can be posted there. 
+
+<!-- 
+[zip file](https://github.com/geoscience-community-codes/GISMO/zipball/master) or a [tar ball](https://github.com/geoscience-community-codes/GISMO/tarball/master) and extract it. Or you can grab the latest
+--> 
