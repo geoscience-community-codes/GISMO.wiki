@@ -1,4 +1,4 @@
-We will endeavor to follow the Git Branching Model described by Vincent Driessen at http://nvie.com/posts/a-successful-git-branching-model/ found <a href="http://nvie.com/posts/a-successful-git-branching-model/">here</a>.
+We will endeavor to follow the Git Branching Model described by Vincent Driessen at http://nvie.com/posts/a-successful-git-branching-model/.
 
 In short:
 
