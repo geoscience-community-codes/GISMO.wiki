@@ -13,7 +13,7 @@ The first is easier, but means you have to download the whole GISMO package each
 #### Download from MATLAB File Exchange
 
 * Download GISMO as a zip file from [MATLAB File Exchange] (http://www.mathworks.com/matlabcentral/fileexchange/52707-geoscience-community-codes-gismo).
-* Unzip (extract) the zip file (your computer will do this automatically if you double-click the file icon).
+* Unzip (extract) the zip file - your computer will do this automatically if you double-click the file icon.
 
 #### Clone the git repository
 
