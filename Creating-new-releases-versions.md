@@ -11,3 +11,5 @@ In short:
 - feature branches may develop over several release cycles before they are reading to merge back into develop and become part of a release
 
 Git tagging is described <a href="https://git-scm.com/book/en/v2/Git-Basics-Tagging">here</a>.
+
+Semantic release naming (MAJOR.MINOR.BUGFIX) is described at http://semver.org/
