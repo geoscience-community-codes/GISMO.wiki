@@ -10,12 +10,12 @@ There are two ways to download GISMO:<br/>
 
 The first is easier, but means you have to download the whole GISMO package each time you want the latest update. The second means makes the update procedure trivial, and is the best choice if you may eventually want to contribute to GISMO (please do!).
 
-#### Download from MATLAB File Exchange
+**1. Download from MATLAB File Exchange**
 
 * Download GISMO as a zip file from [MATLAB File Exchange] (http://www.mathworks.com/matlabcentral/fileexchange/52707-geoscience-community-codes-gismo).
 * Unzip (extract) the zip file - your computer will do this automatically if you double-click the file icon.
 
-#### Clone the git repository
+**2. Clone the git repository**
 
 If you have the version-control system [git](https://git-scm.com/) installed on your computer, you can "clone" the GISMO repository at a command prompt with:
 
