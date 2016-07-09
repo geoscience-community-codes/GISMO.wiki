@@ -4,11 +4,11 @@ To use GISMO you will need [MATLAB](http://uk.mathworks.com/products/matlab) (we
 
 ### 2.2 Downloading
 
-If you use the version-control system [git](https://git-scm.com/), (we highly recommend this) you can clone the GISMO repository with:
+If you have the version-control system [git](https://git-scm.com/) installed on your computer, you can "clone" the GISMO repository at a command prompt with:
 
     git clone https://github.com/geoscience-community-codes/GISMO.git
 
-Otherwise, you can download GISMO as a [zip file](https://github.com/geoscience-community-codes/GISMO/zipball/master) or a [tar ball](https://github.com/geoscience-community-codes/GISMO/tarball/master) and extract it. Or you can grab the latest zip file from [MATLAB File Exchange] (http://www.mathworks.com/matlabcentral/fileexchange/52707-geoscience-community-codes-gismo).
+Otherwise, you can download GISMO as a <!-- [zip file](https://github.com/geoscience-community-codes/GISMO/zipball/master) or a [tar ball](https://github.com/geoscience-community-codes/GISMO/tarball/master) and extract it. Or you can grab the latest--> zip file from [MATLAB File Exchange] (http://www.mathworks.com/matlabcentral/fileexchange/52707-geoscience-community-codes-gismo).
 
 Either way, you should end up have a local directory 'GISMO'.
 
