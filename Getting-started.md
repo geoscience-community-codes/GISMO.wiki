@@ -8,7 +8,7 @@ There are two ways to download GISMO:<br/>
 1. Download a zip file from MATLAB File Exchange<br/>
 2. Clone the git repository from this GitHub site<br/>
 
-The first is easier, but means you have to download the whole GISMO package each time you want the latest update. The second means makes the update procedure trivial, and is the best choice if you may eventually want to contribute to GISMO (please do!).
+The first way is easier, but means you have to download the whole GISMO package each time you want the latest update. The second way makes the update procedure trivial, and is the best choice if you may eventually want to contribute to GISMO (please do!).
 
 **1. Download from MATLAB File Exchange**
 
