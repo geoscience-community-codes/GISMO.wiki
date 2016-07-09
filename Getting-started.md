@@ -4,13 +4,26 @@ To use GISMO you will need [MATLAB](http://uk.mathworks.com/products/matlab) (we
 
 ### 2.2 Downloading
 
+There are two ways to download GISMO:
+1. Download a zip file from MATLAB File Exchange
+2. Clone the git repository from this GitHub site
+
+The first is easier, but means you have to download the whole GISMO package each time you want the latest update. The second means makes the update procedure trivial, and is the best choice if you may eventually want to contribute to GISMO (please do!).
+
+#### Download from MATLAB File Exchange
+
+* Download GISMO as a zip file from [MATLAB File Exchange] (http://www.mathworks.com/matlabcentral/fileexchange/52707-geoscience-community-codes-gismo).
+* Unzip (extract) the zip file (your computer will do this automatically if you double-click the file icon).
+
+#### Clone the git repository
+
 If you have the version-control system [git](https://git-scm.com/) installed on your computer, you can "clone" the GISMO repository at a command prompt with:
 
     git clone https://github.com/geoscience-community-codes/GISMO.git
 
-Otherwise, you can download GISMO as a zip file from [MATLAB File Exchange] (http://www.mathworks.com/matlabcentral/fileexchange/52707-geoscience-community-codes-gismo).
+### 2.3 Move the GISMO folder to a sensible location
 
-Either way, you should end up have a local directory 'GISMO'.
+You should now have a 'GISMO' directory, probably in your "Downloads" directory.
 
 Move the GISMO directory to somewhere sensible, e.g.:
 
@@ -28,7 +41,7 @@ on Windows
 
 From now on we will assume the directory is /home/username/src/GISMO.
 
-### 2.3 Installation
+### 2.4 Installation
 
 Let's assume your copy of GISMO is stored locally on your filesystem as /home/username/src/GISMO.
 
@@ -53,7 +66,7 @@ should return:
 
     /home/username/src/GISMO/classes/@Catalog/Catalog.m
 
-### 2.4 Stay informed
+### 2.5 Stay informed
 
 If you are using GISMO we strongly recommend you join [[The GISMO Users Group]] for advice and updates. Any questions relating to GISMO can be posted there. 
 
