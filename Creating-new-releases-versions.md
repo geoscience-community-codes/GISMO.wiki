@@ -6,7 +6,7 @@ In short:
 - develop branch is basis for all new development
 - feature (e.g. feature/seismic_trace_toolkit) branches are created from develop branch
 - release branches (e.g. release_1.1.1) are created from develop branch, and once started, no new features are added - just bug fixing
-- once release branch in finalized, it is merged into master and tagged as a new version (and then documented here). It is also merged into develop (which may have changed since release branch was first made, so may have some manual merging to do)
+- once release branch in finalized, it is merged into master and tagged as a new version (and then documented at https://github.com/geoscience-community-codes/GISMO/releases). It is also merged into develop (which may have changed since release branch was first made, so may have some manual merging to do)
 - release branch can then be removed
 - feature branches may develop over several release cycles before they are reading to merge back into develop and become part of a release
 
