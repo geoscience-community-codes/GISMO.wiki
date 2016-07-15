@@ -8,17 +8,24 @@ GISMO.wiki/      - used for modifying to GISMO wiki [https://github.com/geoscien
 
 Assuming you are in your src/ directory, the following commands are needed:
 
+_Clone GISMO repository, checkout develop branch:_
     git clone https://github.com/geoscience-community-codes/GISMO.git GISMO
     cd GISMO
     git checkout develop
+    cd ..
 
+_Clone the GISMO wiki repository:_
     git clone https://github.com/geoscience-community-codes/GISMO.wiki.git GISMO.wiki
 
+_Clone the GISMO repository, checkout the gh-pages branch:_
     git clone https://github.com/geoscience-community-codes/GISMO GISMO.website 
     cd GISMO.website 
     git checkout gh-pages
+    cd ..
 
 You can see that the GISMO.website repository is actually just the GISMO repository, but checked-out to the gh-pages branch. The GISMO.wiki repository is a separate repository stored at a different address by github.
+
+**Code repository**
 
 In GISMO/, I work on the develop branch, though usually only by branching off it and merging back onto it. I rarely modify develop directly. And I never modify the master branch directly. The master branch should only contain releases (like X.y.z, e.g. 1.2.1). 
 
