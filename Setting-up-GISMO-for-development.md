@@ -2,22 +2,31 @@ I describe here the way I use git to develop GISMO.
 
 My directory setup is to create a directory like /home/glenn/src/ and then within the src/ directory, create the following:
 
-GISMO/           - used for modifying the GISMO code base [https://github.com/geoscience-community-codes/GISMO]
-GISMO.website/   - used for modifying the GISMO website [http://geoscience-community-codes.github.io/GISMO]
-GISMO.wiki/      - used for modifying to GISMO wiki [https://github.com/geoscience-community-codes/GISMO/wiki] (rarely: I mostly edit it directly online).
+    GISMO/           
+    GISMO.website/   - 
+    GISMO.wiki/      - used for modifying to GISMO wiki [https://github.com/geoscience-community-codes/GISMO/wiki] (rarely: I mostly edit it directly online).
+
+What are these?
+* GISMO:         - used for modifying the GISMO code base [https://github.com/geoscience-community-codes/GISMO]
+* GISMO.website: - used for modifying the GISMO website [http://geoscience-community-codes.github.io/GISMO]
+* GISMO.wiki:    - used for modifying to GISMO wiki [https://github.com/geoscience-community-codes/GISMO/wiki] (rarely: I mostly edit it directly online).
+
 
 Assuming you are in your src/ directory, the following commands are needed:
 
 _Clone GISMO repository, checkout develop branch:_
+
     git clone https://github.com/geoscience-community-codes/GISMO.git GISMO
     cd GISMO
     git checkout develop
     cd ..
 
 _Clone the GISMO wiki repository:_
+
     git clone https://github.com/geoscience-community-codes/GISMO.wiki.git GISMO.wiki
 
 _Clone the GISMO repository, checkout the gh-pages branch:_
+
     git clone https://github.com/geoscience-community-codes/GISMO GISMO.website 
     cd GISMO.website 
     git checkout gh-pages
