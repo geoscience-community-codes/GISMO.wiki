@@ -1,5 +1,7 @@
 I describe here the way I use git to develop GISMO.
 
+### Directory structure
+
 My directory setup is to create a directory like /home/glenn/src/ and then within the src/ directory, create the following:
 
     GISMO/           
@@ -11,6 +13,7 @@ What are these?
 * GISMO.website: - used for modifying the GISMO website [http://geoscience-community-codes.github.io/GISMO]
 * GISMO.wiki:    - used for modifying to GISMO wiki [https://github.com/geoscience-community-codes/GISMO/wiki] (rarely: I mostly edit it directly online).
 
+### Setting it up
 
 Assuming you are in your src/ directory, the following commands are needed:
 
@@ -34,7 +37,7 @@ _Clone the GISMO repository, checkout the gh-pages branch:_
 
 You can see that the GISMO.website repository is actually just the GISMO repository, but checked-out to the gh-pages branch. The GISMO.wiki repository is a separate repository stored at a different address by github.
 
-**Code repository**
+### Code repository, working with branches
 
 In GISMO/, I work on the develop branch, though usually only by branching off it and merging back onto it. I rarely modify develop directly. And I never modify the master branch directly. The master branch should only contain releases (like X.y.z, e.g. 1.2.1). 
 
