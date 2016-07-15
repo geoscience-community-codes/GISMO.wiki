@@ -8,15 +8,15 @@ GISMO.wiki/      - used for modifying to GISMO wiki [https://github.com/geoscien
 
 Assuming you are in your src/ directory, the following commands are needed:
 
-`git clone https://github.com/geoscience-community-codes/GISMO.git GISMO`
-`cd GISMO`
-`git checkout develop`
+    git clone https://github.com/geoscience-community-codes/GISMO.git GISMO
+    cd GISMO
+    git checkout develop
 
-`git clone https://github.com/geoscience-community-codes/GISMO.wiki.git GISMO.wiki`
+    git clone https://github.com/geoscience-community-codes/GISMO.wiki.git GISMO.wiki
 
-`git clone https://github.com/geoscience-community-codes/GISMO GISMO.website`
-`cd GISMO.website`
-`git checkout gh-pages`
+    git clone https://github.com/geoscience-community-codes/GISMO GISMO.website 
+    cd GISMO.website 
+    git checkout gh-pages
 
 You can see that the GISMO.website repository is actually just the GISMO repository, but checked-out to the gh-pages branch. The GISMO.wiki repository is a separate repository stored at a different address by github.
 
