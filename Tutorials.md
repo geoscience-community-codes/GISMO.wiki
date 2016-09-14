@@ -1,15 +1,17 @@
-### 1. [[The Waveform Suite]] 
+### 1. [[Seismic waveform data in GISMO: The Waveform Suite]] 
 
-The Waveform Suite is the toolbox around which GISMO originally grew, providing the waveform handling capabilities. Today, GISMO has absorbed The Waveform Suite - it is a superset of those tools.
+The Waveform Suite is the toolbox around which GISMO originally grew, providing the waveform handling capabilities. The Waveform Suite no longer exists as a separate project - today it is a component of GISMO. 
 
 #### Overview:
 
 The first task is to read your seismic data into a waveform object. The steps are to tell GISMO:
+
 * where to get the data from ([[datasource|the-datasource-class]])
 * which stations/channels/networks & locations to get data for ([[scnlobject|the-scnlobject-class]])
 * the start and end of the time window you wish to get data for ([[waveform|the-waveform-class]])
 
 For example, to load data from a SAC file:
+
     ds = datasource('sac', '/path/to/mysacfile.sac');
     scnl = scnlobject('REF', 'EHZ', 'AV', '--');
     startTime = '2009/03/23 06:00:00';
@@ -17,18 +19,23 @@ For example, to load data from a SAC file:
     w = waveform(ds, scnl, startTime, endTime);
 
 To load from other data sources, all that changes is the datasource call, e.g. IRIS DMC webservices:
+
     ds = datasource('irisdmcws');
 
 e.g. Antelope/CSS3.0 database:
+
     ds = datasource('antelope', '/path/to/mydatabase');
 
 e.g. Earthworm/Winston waveserver:
+
     ds = datasource('winston', 'pub1.avo.wr.usgs', 16022); % 
 
 e.g. Miniseed file:
+
     ds = datasource('miniseed', '/path/to/myminiseedfile.mseed');
 
 e.g. Seisan file:
+
     ds = datasource('seisan', '/path/to/myseisanfile');
 
 It is also possible to load from multiple files at once with more complex datasource commands.
