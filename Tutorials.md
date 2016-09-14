@@ -46,13 +46,13 @@ Similarly, more than one station/channel/network/location can be loaded at once 
 
 Once you have loaded your data into a waveform object (or into an array of waveform objects), you can do common tasks like make a time series plot, detrend or filter, plot an amplitude spectrum, a spectrogram or a helicorder. Here are some simple examples:
 
-plot(w);
-w = detrend(w);
-f = filterobject('b', [0.5 10], 2); % define a filter, bandpass 0.5-10 Hz, 2 poles
-w = filtfilt(f,w); % apply two-way filter
-plot_spectrum(w);
-spectrogram(w);
-plot_helicorder(w);
+    plot(w);
+    w = detrend(w);
+    f = filterobject('b', [0.5 10], 2); % define a filter, bandpass 0.5-10 Hz, 2 poles
+    w = filtfilt(f,w); % apply two-way filter
+    plot_spectrum(w);
+    spectrogram(w);
+    plot_helicorder(w);
 
 As you can see, the commands are self-explanatory. These are just a few of the built-in functions ("methods") that can be applied to waveform objects.
 
