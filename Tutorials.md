@@ -2,16 +2,59 @@
 
 The Waveform Suite is the toolbox around which GISMO originally grew, providing the waveform handling capabilities. Today, GISMO has absorbed The Waveform Suite - it is a superset of those tools.
 
-Core classes:
-* [[waveform|the-waveform-class]]
+#### Overview:
+
+The first task is to read your seismic data into a waveform object. The steps are to tell GISMO:
+* where to get the data from ([[datasource|the-datasource-class]])
+* which stations/channels/networks & locations to get data for ([[scnlobject|the-scnlobject-class]])
+* the start and end of the time window you wish to get data for ([[waveform|the-waveform-class]])
+
+For example, to load data from a SAC file:
+    ds = datasource('sac', '/path/to/mysacfile.sac');
+    scnl = scnlobject('REF', 'EHZ', 'AV', '--');
+    startTime = '2009/03/23 06:00:00';
+    endTime = '2009/03/23 07:00:00';
+    w = waveform(ds, scnl, startTime, endTime);
+
+To load from other data sources, all that changes is the datasource call, e.g. IRIS DMC webservices:
+    ds = datasource('irisdmcws');
+
+e.g. Antelope/CSS3.0 database:
+    ds = datasource('antelope', '/path/to/mydatabase');
+
+e.g. Earthworm/Winston waveserver:
+    ds = datasource('winston', 'pub1.avo.wr.usgs', 16022); % 
+
+e.g. Miniseed file:
+    ds = datasource('miniseed', '/path/to/myminiseedfile.mseed');
+
+e.g. Seisan file:
+    ds = datasource('seisan', '/path/to/myseisanfile');
+
+It is also possible to load from multiple files at once with more complex datasource commands.
+
+Similarly, more than one station/channel/network/location can be loaded at once with more complex scnlobject calls.
+
+#### Processing / Analyzing waveform data
+
+Once you have loaded your data into a waveform object (or into an array of waveform objects), you can do common tasks like make a time series plot, detrend or filter, plot an amplitude spectrum, a spectrogram or a helicorder. Here are some simple examples:
+
+plot(w);
+w = detrend(w);
+f = filterobject('b', [0.5 10], 2); % define a filter, bandpass 0.5-10 Hz, 2 poles
+w = filtfilt(f,w); % apply two-way filter
+plot_spectrum(w);
+spectrogram(w);
+plot_helicorder(w);
+
+As you can see, the commands are self-explanatory. These are just a few of the built-in functions ("methods") that can be applied to waveform objects.
+
+Full list of Waveform Suite classes:
 * [[datasource|the-datasource-class]]
 * [[scnlobject|the-scnlobject-class]]
-
-Additional companion classes are included with the waveform suite to assist common tasks. The filterobject class provides a method of filtering waveform data with a Butterworth filter. Using this class, multiple waveforms can be filtered with minimal coding. The spectralobject class was designed to simplify the creation and display of spectrogram (or periodogram) data. 
-
+* [[waveform|the-waveform-class]]
 * [[filterobject|the-filterobject-class]]
 * [[spectralobject|the-spectralobject-class]]
-
 
 ### 2. Seismic event catalogs
 Classes:
