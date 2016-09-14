@@ -12,7 +12,7 @@ The first task is to read your seismic data into a waveform object. The steps ar
 
 For example, to load data from a SAC file:
 
-    ds = datasource('sac', '/path/to/mysacfile.sac');
+    ds = [[datasource|the-datasource-class]]('sac', '/path/to/mysacfile.sac');
     scnl = scnlobject('REF', 'EHZ', 'AV', '--');
     startTime = '2009/03/23 06:00:00';
     endTime = '2009/03/23 07:00:00';
