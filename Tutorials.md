@@ -56,7 +56,8 @@ Once you have loaded your data into a waveform object (or into an array of wavef
 
 As you can see, the commands are self-explanatory. These are just a few of the built-in functions ("methods") that can be applied to waveform objects.
 
-Full list of Waveform Suite classes:
+For more detailed/advanced examples, consult these pages:
+* [[The Waveform Suite]]
 * [[datasource|the-datasource-class]]
 * [[scnlobject|the-scnlobject-class]]
 * [[waveform|the-waveform-class]]
