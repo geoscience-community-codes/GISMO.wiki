@@ -4,7 +4,7 @@ The Waveform Suite is the toolbox around which GISMO originally grew, providing 
 
 #### Overview:
 
-The first task is to read your seismic data into a waveform object. The steps are to tell GISMO:
+The first task is to read your seismic data into a [[waveform|the-waveform-class]] object. The steps are to tell GISMO:
 
 * where to get the data from ([[datasource|the-datasource-class]])
 * which stations/channels/networks & locations to get data for ([[scnlobject|the-scnlobject-class]])
@@ -28,7 +28,7 @@ e.g. Antelope/CSS3.0 database:
 
 e.g. Earthworm/Winston waveserver:
 
-    ds = datasource('winston', 'pub1.avo.wr.usgs', 16022); % 
+    ds = datasource('winston', 'host/ip address', port-number); 
 
 e.g. Miniseed file:
 
@@ -38,9 +38,9 @@ e.g. Seisan file:
 
     ds = datasource('seisan', '/path/to/myseisanfile');
 
-It is also possible to load from multiple files at once with more complex datasource commands.
+It is also possible to load from multiple files at once with more complex [[datasource|the-datasource-class]] commands.
 
-Similarly, more than one station/channel/network/location can be loaded at once with more complex scnlobject calls.
+Similarly, more than one station/channel/network/location can be loaded at once with more complex [[scnlobject|the-scnlobject-class]] calls.
 
 #### Processing / Analyzing waveform data
 
