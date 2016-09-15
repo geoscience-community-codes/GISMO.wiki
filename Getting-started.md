@@ -45,16 +45,16 @@ From now on we will assume the directory is /home/username/src/GISMO.
 
 Let's assume your copy of GISMO is stored locally on your filesystem as /home/username/src/GISMO.
 
-Start MATLAB. At the MATLAB prompt (>>), type:
+Start (or restart) MATLAB. At the MATLAB prompt (>>), type:
 
-    >> edit startup.m
+    >> edit startup.m   
 
-This file may or may not already exist. If it does - add these two lines to the end. If not, the file will be blank, so just add these two lines:
+MATLAB looks for a startup.m file when it starts up. If it finds it, it runs it. So by creating/modifying your startup.m file, you are telling MATLAB to run things automatically when it starts up. Find out more about startup.m files at http://www.mathworks.com/help/matlab/ref/startup.html. In this case, our goal is to get MATLAB to call startup_GISMO, which adds paths to all the GISMO files. So startup.m must call startup_GISMO. You do this by adding these two lines to the end of your startup.m file:
 
     addpath('/home/username/src/GISMO')
     startup_GISMO
 
-Save this file, then execute it:
+Again, remember, here you must replace home/username/src/GISMO by the path where you placed GISMO on your system. Now you can either restart MATLAB, or simply tell MATLAB to run startup.m now by typing startup at the MATLAB prompt (>>):
 
     >> startup
 
@@ -65,6 +65,8 @@ If you have installed GISMO correctly, the command:
 should return:
 
     /home/username/src/GISMO/classes/@Catalog/Catalog.m
+
+Again, the /home/username/src/GISMO part will be different on your system.
 
 ### 2.5 Stay informed
 
