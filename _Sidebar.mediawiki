@@ -3,6 +3,7 @@
 # [[Historical Development]]
 # [[Getting started]]
 # <b>* [[Tutorials]] *</b>
+# <b>* [[Workflow examples]] *</b>
 # [[The GISMO Users Group]]
 # [[Reporting errors, bugs, issues]]
 # [[Contributing to GISMO]]
