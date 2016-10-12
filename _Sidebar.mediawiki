@@ -2,6 +2,7 @@
 # [[Who uses it?]]
 # [[Historical Development]]
 # [[Getting started]]
+# <b>* [[GISMO data types (classes)]] *</b>
 # <b>* [[Tutorials]] *</b>
 # <b>* [[Workflow examples]] *</b>
 # [[The GISMO Users Group]]
