@@ -1,4 +1,5 @@
 A waveform variable holds seismic timeseries data and related metadata. The best place to start is with the help command:
+
     help waveform
 
 The simplest 
@@ -27,4 +28,5 @@ For help on any specific method you can use
     help waveform.methodName
 
 e.g., for help on the plot method for waveform variables:
+
     help waveform.plot
