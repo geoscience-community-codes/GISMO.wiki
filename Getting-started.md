@@ -21,7 +21,7 @@ If you have the version-control system [git](https://git-scm.com/) installed on 
 
     git clone https://github.com/geoscience-community-codes/GISMO.git
 
-### 2.3 Move the GISMO folder to a sensible location
+### Move the GISMO folder to a sensible location
 
 You should now have a 'GISMO' directory, probably in your "Downloads" directory.
 
