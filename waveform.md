@@ -19,9 +19,11 @@ For example, to load data from a SAC file:
 To load data for other file types, or from other file sources, consult [[datasource|the-datasource-class]].
 
 Once you have a waveform object, there are various methods you can use on it. To see a list of all the methods type:
+
     methods(waveform)
 
 For help on any specific method you can use
+
     help waveform.methodName
 
 e.g., for help on the plot method for waveform variables:
