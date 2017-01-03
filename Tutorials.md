@@ -1,29 +1,45 @@
-### 1. Seismic waveform data in GISMO: [[The Waveform Suite]] 
+### 1. Reading seismic waveform data into GISMO
 
-#### 1.1 Reading a waveform data file into MATLAB
+#### 1.1 Reading a MiniSEED (or SEED file) into MATLAB
 
-Usage:
-
-    w = waveform('/path/to/waveform-data-file', 'filetype')
-
-where 'filetype' is 'sac', 'seed', 'miniseed' or 'seisan'.
-
-GISMO will simply load all the waveform data for all the network-station-location-channel combinations in the waveform data file.
-
-Examples:
-
-    % load a seisan file
-    w = waveform('/Users/glennthompson/seisan/WAV/1996-06-03-1917-52S.TEST__002','seisan');
-
-    % load a sac file
-    w = waveform('/Users/glennthompson/Dropbox/Professional/Fieldwork/WFDATA/SACdata/rocketabort01.sac','sac');
-
-    % load a seed file
     w = waveform('/Users/glennthompson/Desktop/BCHH_centaur-6_0371_20160901_120000.seed','seed');
 
+#### 1.2 Reading a SAC file into MATLAB
 
+    w = waveform('/Users/glennthompson/Dropbox/Professional/Fieldwork/WFDATA/SACdata/rocketabort01.sac','sac');
 
- 
+#### 1.3 Reading a Seisan file into MATLAB
+
+    w = waveform('/Users/glennthompson/seisan/WAV/1996-06-03-1917-52S.TEST__002','seisan');
+
+#### 1.4 Reading waveform data from IRIS DMC webservices
+When reading from IRIS DMC webservices, you must tell GISMO which datasource to use ('irisdmcws'), which network/station/location/channel combinations to search for (using scnlobject or ChannelTag), and the start and end times of the data window you want to load. All these parameters must be passed to the waveform function call.
+
+    ds = datasource('irisdmcws');
+    scnl = scnlobject('REF', 'EHZ', 'AV', '--');
+    startTime = '2009/03/23 06:00:00';
+    endTime = '2009/03/23 07:00:00';
+    w = waveform(ds, scnl, startTime, endTime);
+
+#### 1.5 Reading waveform data from an Earthworm or Winston waveserver
+Reading from an Earthworm or Winston waveserver is exactly the same as reading from IRIS DMC webservices, except that the datasource should be 'earthworm' or 'winston'.
+
+    ds = datasource('winston');
+    scnl = scnlobject('REF', 'EHZ', 'AV', '--');
+    startTime = '2009/03/23 06:00:00';
+    endTime = '2009/03/23 07:00:00';
+    w = waveform(ds, scnl, startTime, endTime);
+
+#### 1.6 Reading waveform data from an CSS3.0 flat-file database (the format used by Antelope)
+Reading from an CSS3.0 flat-flat database is exactly the same as reading from IRIS DMC webservices, except that the datasource should be 'css3.0' (or 'antelope')
+
+    ds = datasource('css3.0');
+    scnl = scnlobject('REF', 'EHZ', 'AV', '--');
+    startTime = '2009/03/23 06:00:00';
+    endTime = '2009/03/23 07:00:00';
+    w = waveform(ds, scnl, startTime, endTime);
+
+###
 
 #### Overview:
 
@@ -64,6 +80,8 @@ e.g. Seisan file:
 It is also possible to load from multiple files at once with more complex [[datasource|the-datasource-class]] commands.
 
 Similarly, more than one station/channel/network/location can be loaded at once with more complex [[scnlobject|the-scnlobject-class]] calls.
+
+[[The Waveform Suite]] 
 
 #### Processing / Analyzing waveform data
 
