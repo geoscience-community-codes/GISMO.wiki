@@ -1,6 +1,29 @@
 ### 1. Seismic waveform data in GISMO: [[The Waveform Suite]] 
 
-The Waveform Suite is the toolbox around which GISMO originally grew, providing the waveform handling capabilities. The Waveform Suite no longer exists as a separate project - today it is a component of GISMO. 
+The Waveform Suite is the toolbox around which GISMO originally grew, providing the waveform handling capabilities. The Waveform Suite no longer exists as a separate project - today it is a component of GISMO - and still growing.
+
+So how do you read a SEED, MiniSEED, SAC or Seisan file into MATLAB using GISMO? It is as simple as this:
+
+    w = waveform('/path/to/waveform-data-file', 'filetype')
+
+where 'filetype' is 'sac', 'seed', 'miniseed' or 'seisan'.
+
+GISMO will simply load all the waveform data for all the network-station-location-channel combinations in the waveform data file.
+
+Examples:
+
+    % load a seisan file
+    w = waveform('/Users/glennthompson/seisan/WAV/1996-06-03-1917-52S.TEST__002','seisan');
+
+    % load a sac file
+    w = waveform('/Users/glennthompson/Dropbox/Professional/Fieldwork/WFDATA/SACdata/rocketabort01.sac','sac');
+
+    % load a seed file
+    w = waveform('/Users/glennthompson/Desktop/BCHH_centaur-6_0371_20160901_120000.seed','seed');
+
+
+
+ 
 
 #### Overview:
 
