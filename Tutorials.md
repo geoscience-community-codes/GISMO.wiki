@@ -1,8 +1,8 @@
 ### 1. Seismic waveform data in GISMO: [[The Waveform Suite]] 
 
+#### 1.1 Reading a waveform data file into MATLAB
 
-
-So **how do you read a SEED, MiniSEED, SAC or Seisan file into MATLAB** using GISMO? It is as simple as this:
+Usage:
 
     w = waveform('/path/to/waveform-data-file', 'filetype')
 
