@@ -1,6 +1,6 @@
 ### 1. Seismic waveform data in GISMO: [[The Waveform Suite]] 
 
-The Waveform Suite is the toolbox around which GISMO originally grew, providing the waveform handling capabilities. The Waveform Suite no longer exists as a separate project - today it is a component of GISMO - and still growing.
+
 
 So **how do you read a SEED, MiniSEED, SAC or Seisan file into MATLAB** using GISMO? It is as simple as this:
 
