@@ -39,6 +39,7 @@ Reading from an CSS3.0 flat-flat database is exactly the same as reading from IR
     endTime = '2009/03/23 07:00:00';
     w = waveform(ds, scnl, startTime, endTime);
 
+<!--
 ###
 
 #### Overview:
@@ -104,6 +105,8 @@ For more detailed/advanced examples, consult these pages:
 * [[waveform|the-waveform-class]]
 * [[filterobject|the-filterobject-class]]
 * [[spectralobject|the-spectralobject-class]]
+
+-->
 
 ### 2. Seismic event catalogs
 Classes:
