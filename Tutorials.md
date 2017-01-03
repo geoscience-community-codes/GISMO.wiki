@@ -24,7 +24,7 @@ When reading from IRIS DMC webservices, you must tell GISMO which datasource to 
 #### 1.5 Reading waveform data from an Earthworm or Winston waveserver
 Reading from an Earthworm or Winston waveserver is exactly the same as reading from IRIS DMC webservices, except that the datasource should be 'earthworm' or 'winston'.
 
-    ds = datasource('winston');
+    ds = datasource('winston', 'host-ip-address', port_number);
     scnl = scnlobject('REF', 'EHZ', 'AV', '--');
     startTime = '2009/03/23 06:00:00';
     endTime = '2009/03/23 07:00:00';
@@ -33,7 +33,7 @@ Reading from an Earthworm or Winston waveserver is exactly the same as reading f
 #### 1.6 Reading waveform data from an CSS3.0 flat-file database (the format used by Antelope)
 Reading from an CSS3.0 flat-flat database is exactly the same as reading from IRIS DMC webservices, except that the datasource should be 'css3.0' (or 'antelope')
 
-    ds = datasource('css3.0');
+    ds = datasource('css3.0', 'path/to/database');
     scnl = scnlobject('REF', 'EHZ', 'AV', '--');
     startTime = '2009/03/23 06:00:00';
     endTime = '2009/03/23 07:00:00';
