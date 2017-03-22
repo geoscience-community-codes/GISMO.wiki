@@ -15,10 +15,6 @@ Classes:
 Classes:
 * sacpz
 * response
-<--
-* [sacpz](https://geoscience-community-codes.github.io/GISMO/cookbook_results/sacpz_cookbook.html)
-* [response](https://geoscience-community-codes.github.io/GISMO/cookbook_results/response_cookbook.html)
--->
 
 Example:
 * [[Downsample and deconvolve instrument response]]
@@ -32,7 +28,7 @@ Classes:
 * [drumplot](https://geoscience-community-codes.github.io/GISMO/cookbook_results/drumplot_cookbook.html)
 
 ### 6. STA/LTA Detector
-* [sta_lta](https://geoscience-community-codes.github.io/GISMO/tutorials/drumplot/cookbook.html#5)
+* [sta_lta](https://geoscience-community-codes.github.io/GISMO/cookbook_results/drumplot_cookbook.html#5)
 
 ### 7. Correlation analysis
 * [[correlation|The Correlation Class]]
