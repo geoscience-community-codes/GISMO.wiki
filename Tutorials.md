@@ -124,7 +124,7 @@ Example:
 
 ### 4. RSAM data
 Classes:
-* [rsam](https://geoscience-community-codes.github.io/GISMO/tutorials/rsam/cookbook.html)
+* [rsam](https://geoscience-community-codes.github.io/GISMO/cookbook_results/rsam_cookbook.html)
 
 ### 5. Helicorder plots (drum plots)
 Classes:
