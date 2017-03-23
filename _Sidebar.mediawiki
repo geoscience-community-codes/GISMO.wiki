@@ -5,6 +5,7 @@
 # [[GISMO data types]]
 # <b>* [[Tutorials]] *</b>
 # <b>* [[Workflow examples]] *</b>
+# <b>* [[Applications]] *</b>
 # [[The GISMO Users Group]]
 # [[Reporting errors, bugs, issues]]
 # [[Contributing to GISMO]]
