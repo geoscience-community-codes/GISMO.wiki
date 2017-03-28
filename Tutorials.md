@@ -24,10 +24,11 @@ Classes:
 * [rsam](https://geoscience-community-codes.github.io/GISMO/cookbook_results/rsam_cookbook.html)
 
 Computing RSAM from a waveform object:
-    help waveform2rsam
+    `help waveform2rsam`
 
 Computing RSAM for days/weeks/months of waveform data:
-    help rsam_wrapper
+    `help rsam_wrapper`
+
     See [this example](https://geoscience-community-codes.github.io/GISMO/cookbook_results/rsam_wrapper_test.html)
 
 ### 5. Helicorder plots (drum plots)
@@ -38,8 +39,10 @@ Classes:
 * [sta_lta](https://geoscience-community-codes.github.io/GISMO/cookbook_results/drumplot_cookbook.html#5)
 
 ### 7. Correlation analysis
+Classes:
 * [[correlation|The Correlation Class]]
-[cookbook](https://geoscience-community-codes.github.io/GISMO/cookbook_results/correlation_cookbook.html)
+
+[Cookbook](https://geoscience-community-codes.github.io/GISMO/cookbook_results/correlation_cookbook.html)
 
 ### 8. Interfacing GISMO with other tools
 #### 8.1 [[ObsPy]]
