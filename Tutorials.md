@@ -26,10 +26,8 @@ Classes:
 Computing RSAM from a waveform object:
     `help waveform2rsam`
 
-Computing RSAM for days/weeks/months of waveform data:
-    `help rsam_wrapper`
-
-See [this example](https://geoscience-community-codes.github.io/GISMO/cookbook_results/rsam_wrapper_test.html) for an example of running rsam_wrapper on data from Sakurajima.
+To compute RSAM data for long sequences of waveform data (days, weeks, months etc.)
+* [rsam_wrapper](https://geoscience-community-codes.github.io/GISMO/cookbook_results/rsam_wrapper_cookbook.html)
 
 ### 5. Helicorder plots (drum plots)
 Classes:
