@@ -9,7 +9,7 @@
 # [[The GISMO Users Group]]
 # [[Reporting errors, bugs, issues]]
 # [[Contributing to GISMO]]
-# [[help us - SUGGESTED CITATION]]
+# <b>* [[help us - SUGGESTED CITATION]] *</b>
 # [[News]]
 # [[Future Development]]
 # [[Links]]
