@@ -1,7 +1,7 @@
 ### 1. Seismic waveform data
 Classes:
 * [waveform](https://geoscience-community-codes.github.io/GISMO/cookbook_results/waveform_cookbook.html)
-* [Working with waveform data from IRIS](https://youtu.be/yb9zZh7omGI)
+* [VIDEO: Working with waveform data from IRIS](https://youtu.be/yb9zZh7omGI)
 
 ### 2. Seismic event catalogs
 Classes:
