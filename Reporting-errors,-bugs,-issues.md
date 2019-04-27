@@ -14,7 +14,7 @@ To help other GISMO users - including the developers - solve your GISMO problem,
 * **A short, reproducible test-case if appropriate**
 * your operating system (MacOS, Linux, Windows) and version (e.g. macOS Mojave, Centos 7.5, Windows 10).
 * whether your version of GISMO is from a downloaded zip file, or from using git clone
-* when you last downloaded/updated GISMO
+* for those using git, please open a terminal window and change to your GISMO directory, and then issue the command 'git status', and include the output in your report. See additional notes for git users at the bottom of this page.
 * your version of MATLAB (e.g. 2018a), you can find this with the 'ver' command. For example, I get this:
 `>> ver`
 `-----------------------------------------------------------------------------------------------------`
@@ -44,5 +44,43 @@ This will capture all of the variables in your MATLAB workspace. If you send thi
 Bugs/errors/issues with GISMO should be reported via the [GISMO Users Group](https://groups.google.com/forum/?hl=en#!forum/gismotools). 
 
 Alternatively, issues can be posted directly on the [GitHub Issue Tracker](https://github.com/geoscience-community-codes/GISMO/issues), but we do not recommend this as only the developers are likely to check this, and even then, very rarely. To learn how to make best use of the GitHub Issues tracker see [this guide](https://guides.github.com/features/issues/)
+
+## Additional notes for git users
+We highly recommend that GISMO users use git to clone and pull (update) their local GISMO repository, rather than download Zip files from Github or MathWorks file exchange. (See the [Getting Started with GISMO] page to git clone the repository).
+
+If you open a terminal window (or command prompt on Windows) and cd (change directory) to the GISMO directory, you can then type:
+
+git status
+
+to see what branch you are on. For example, I see:
+
+`joule:GISMO glennthompson$ git status`
+`On branch develop`
+`Your branch is up to date with 'origin/develop'.`
+
+`nothing to commit, working tree clean`
+
+The most important thing is the first 2 lines:
+`On branch develop`
+`Your branch is up to date with 'origin/develop'.`
+
+This means I am on the "develop" branch, and that it is tracking the "develop" branch at the origin, which is the repository on GitHub. Most of you will be on the "master" branch instead.
+
+However, if you are not up to date with the origin you will see a different message, prompting you to pull the changes. You do this with:
+
+`git pull`
+
+As I mentioned already, you are probably on the "master" branch. But this does not get updated often - only when there is an official release. So if you want to be more on the bleeding edge, and this is definitely helpful if we need to modify GISMO to fix an issue you are reporting, it is useful if you switch to the "develop" branch. All you need to do is:
+
+`git checkout develop`
+
+This will magically update all the files in your GISMO directly to match what the "develop" branch on GitHub. I can modify this branch on my computer, push the changes to github, and you can pull them down and test them on your computer.
+
+To switch back to the master branch at anytime, just do:
+
+`git checkout master`
+
+This way of working makes it much easier to solve problems compared to downloading Zip files. 
+
 
 ***
