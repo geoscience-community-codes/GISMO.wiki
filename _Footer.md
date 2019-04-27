@@ -10,4 +10,4 @@
 |
 [Getting started](https://github.com/geoscience-community-codes/GISMO/wiki/Getting-started) 
 |
-[Reporting problems](https://github.com/geoscience-community-codes/GISMO/wiki/Reporting-issues,bugs,errors)
+[Reporting problems](https://github.com/geoscience-community-codes/GISMO/wiki/Reporting-errors%2C-bugs%2C-issues)
