@@ -6,11 +6,21 @@ Welcome to the GISMO Wiki!
 
 <b>Select pages from the sidebar menu to the right -----------------></b>
 
+# GISMO
+A seismic data analysis toolbox for MATLAB. It can be useful for research, monitoring and education.
 
-GISMO helps a lot of researchers prepare their papers for conferences and publication. There are around 300 subscribers to the GISMO Users listserv and GISMO is downloaded over 1000 times a year. But GISMO is supported by unpaid volunteers only. So please help us out by citing this work in your paper. Suggested citation:
+Steps:
+<ol>
+<li><a href="https://github.com/geoscience-community-codes/GISMO/wiki/The-GISMO-Users-Group">Sign up for the Users Group</a></li>
+<li><a href="https://github.com/geoscience-community-codes/GISMO/wiki/Getting-started">Download/Install GISMO</a></li>
+<li><a href="http://github.com/geoscience-community-codes/GISMO/wiki/">Explore the GISMO wiki...</a></li>
+<li><a href="http://github.com/geoscience-community-codes/GISMO/wiki/Tutorials">... especially the tutorials</a></li>
+<li><a href="http://geoscience-community-codes.github.io/GISMO/">Visit the GISMO website</a></li>
+<li><a href="https://github.com/geoscience-community-codes/GISMO/wiki/Reporting-errors%2C-bugs%2C-issues">Get help with GISMO</a></li>
+<li><a href="https://github.com/geoscience-community-codes/GISMO/wiki/help-us---SUGGESTED-CITATION">and please cite GISMO in your work</a></li>  
+</ol>
 
-Thompson G. and Reyes, C., (2017) GISMO - a seismic data analysis toolbox for MATLAB [software package], http://geoscience-community-codes.github.io/GISMO/. Accessed August 2018.
+GISMO helps a lot of researchers prepare their papers for conferences and publication. There are around 350 subscribers to the GISMO Users listserv and GISMO is downloaded over 1000 times a year. But GISMO is supported by unpaid volunteers only. So please cite. See suggested citation style on the wiki to the right. Thank you!
 
-(update the month and year to the date you are visiting this site)
-
-Even better, invite us to collaborate!
+**
+Last updated: Glenn Thompson 2019/04/27
