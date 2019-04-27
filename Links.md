@@ -10,7 +10,7 @@ Applications:
 * IceWeb is an application bundled with GISMO that has been used as a rapid volcano-seismic analysis tool since 1998. The main tool is the <a href="http://www.aeic.alaska.edu/spectrograms/mosaicMaker.php?starthour=13&endhour=1&subnet=Spurr&plotsPerRow=6&submit=Go">Spectrogram browser</a>.
 
 Presentations:
-# [https://agu2017fallmeeting-agu.ipostersessions.com/default.aspx?s=1B-38-BA-3A-47-28-5C-49-A6-A6-C5-F4-25-2C-66-32 AGU iPoster Dec 2017]
+# [https://agu2017fallmeeting-agu.ipostersessions.com/default.aspx?s=1B-38-BA-3A-47-28-5C-49-A6-A6-C5-F4-25-2C-66-32 AGU iPoster Dec 2017](AGU Poster 2017)
 
 Obsolete:
 
