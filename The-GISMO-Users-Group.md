@@ -8,3 +8,4 @@ When you ask to join, tell us something about where you are or why you are inter
 
 It may take us a little time to respond and approve your account. Sorry about any delay. We don't allow automatic sign-up because we don't want someone to get in and spam our users.
 
+If you are having some trouble using GISMO and need help, please read [this guide](https://github.com/geoscience-community-codes/GISMO/wiki/Reporting-errors%2C-bugs%2C-issues) about reporting problems.
