@@ -46,7 +46,7 @@ Bugs/errors/issues with GISMO should be reported via the [GISMO Users Group](htt
 Alternatively, issues can be posted directly on the [GitHub Issue Tracker](https://github.com/geoscience-community-codes/GISMO/issues), but we do not recommend this as only the developers are likely to check this, and even then, very rarely. To learn how to make best use of the GitHub Issues tracker see [this guide](https://guides.github.com/features/issues/)
 
 ## Additional notes for git users
-We highly recommend that GISMO users use git to clone and pull (update) their local GISMO repository, rather than download Zip files from Github or MathWorks file exchange. (See the [Getting Started with GISMO] page to git clone the repository).
+We highly recommend that GISMO users use git to clone and pull (update) their local GISMO repository, rather than download Zip files from Github or MathWorks file exchange. (See the [[Getting started]] page to git clone the repository).
 
 If you open a terminal window (or command prompt on Windows) and cd (change directory) to the GISMO directory, you can then type:
 
