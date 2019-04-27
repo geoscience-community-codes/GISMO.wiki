@@ -4,5 +4,7 @@ Currently the GISMO Users Group is a Google Groups group. I think you can sign u
 
 https://groups.google.com/forum/?hl=en#!forum/gismotools
 
-When you ask to join, tell us something about where you are or why you are interested in GISMO, so we know you are a real user.
+When you ask to join, tell us something about where you are or why you are interested in GISMO, so we know you are a real user. 
+
+It may take us a little time to respond and approve your account. Sorry about any delay. We don't allow automatic sign-up because we don't want someone to get in and spam our users.
 
