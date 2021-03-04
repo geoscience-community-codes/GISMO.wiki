@@ -1,4 +1,4 @@
-This is under development and is currently only available under GISMO/classes/dev.
+This is under development by Celso Reyes and is currently only available under GISMO/classes/dev.
 The SeismicTrace toolkit is intended to become the successor to [[The Waveform Suite]]
 
 Classes adopted so far:
