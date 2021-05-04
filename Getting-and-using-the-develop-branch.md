@@ -12,7 +12,7 @@ To create a new release of GISMO, the develop branch is put through a series of 
 
 ## Why should I use 'develop' ?
 
-The two original developers, Celso Reyes and Mike West, left the GISMO project around a decade ago. I try to keep it alive as a back burner project, though I began transitioning to ObsPy in 2012.
+The two original developers, Celso Reyes and Mike West, left the GISMO project around a decade ago. I try to keep it alive as a back burner project, though I began transitioning to ObsPy in 2012. As stated above, updating the master branch involves a lot of work, which I do not have time for more than once every year or so. So if you are on the master branch, there is really no way to help you.
 
 What this boils down to is **if you want help, you will probably need to switch to the 'develop' branch too**.
 
