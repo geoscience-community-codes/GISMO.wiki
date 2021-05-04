@@ -2,7 +2,7 @@
 # [[Who uses it?]]
 # [[Historical Development]]
 # [[Getting started]]
-# [[Using the develop branch]]
+# [[Getting and using the develop branch]]
 # [[GISMO data types]]
 # <b>* [[Tutorials]] *</b>
 # <b>* [[Workflow examples]] *</b>
