@@ -6,6 +6,10 @@ In this example we:
 * cross-correlate waveform objects
 * plot our aligned waveform objects
 
+
+***
+
+
 **Workflow example 2** 
 Load events from a Seisan database into a Catalog, and add waveform objects
 1. Create a variable that gives the path to the Seisan REA directory and the database where the S-files are stored:
