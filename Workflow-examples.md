@@ -1,4 +1,4 @@
-**[Workflow example 1](https://geoscience-community-codes.github.io/GISMO/exercises/html/loadSacMultiplets_align_plot.html)**
+**[Workflow example 1](https://geoscience-community-codes.github.io/GISMO/exercises/html/loadSacMultiplets_align_plot.html)** 
 
 In this example we:
 * load multiple event files (in this case, SAC files) into MATLAB as waveform objects
@@ -11,6 +11,7 @@ In this example we:
 
 
 **Workflow example 2** 
+
 Load events from a Seisan database into a Catalog, and add waveform objects
 1. Create a variable that gives the path to the Seisan REA directory and the database where the S-files are stored:
 ```matlab
