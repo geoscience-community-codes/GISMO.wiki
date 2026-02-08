@@ -16,5 +16,6 @@
 # [[Links]]
 <hr>
 
-[[Developers Guide]]
-[[Antelope and MATLAB]]
+# Extra:
+* [[Developers Guide]]
+* [[Antelope and MATLAB]]
